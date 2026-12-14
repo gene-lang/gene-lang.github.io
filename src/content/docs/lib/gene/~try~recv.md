@@ -1,0 +1,5 @@
+# $TryRecv
+
+```gene
+$TryRecv
+```

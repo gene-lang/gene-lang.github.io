@@ -1,0 +1,5 @@
+# $ActorFailure
+
+```gene
+$ActorFailure
+```

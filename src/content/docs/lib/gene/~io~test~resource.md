@@ -1,0 +1,5 @@
+# $IoTestResource
+
+```gene
+$IoTestResource
+```

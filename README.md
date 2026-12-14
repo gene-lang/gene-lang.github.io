@@ -11,10 +11,12 @@ website/
 ├── src/
 │   ├── layouts/          # Shared page layouts and navigation
 │   ├── pages/            # Astro pages and Markdown/MDX content
-│   │   ├── docs/         # Documentation index and placeholders
+│   │   ├── docs/         # Documentation index and generated doc routes
 │   │   ├── examples/     # Curated code examples (static rendering only)
 │   │   └── tutorials/    # Tutorial roadmap and status
-│   └── styles/           # (Optional) global styles
+│   ├── content/docs/     # Generated Book and standard library pages
+│   └── data/docs.json    # Generated page metadata and navigation
+├── scripts/sync-docs.mjs # Imports a generated Gene docs corpus
 ├── astro.config.mjs      # Astro configuration
 ├── package.json          # Build scripts and dependencies
 └── tsconfig.json         # TypeScript settings for editor tooling
@@ -50,13 +52,34 @@ The build artefacts are emitted to `website/dist/`. Deploy the contents of this 
 ## Content guidelines
 
 - Code listings are rendered statically and never executed in the browser.
-- Port documentation from `gene/docs/` into `src/pages/docs/` using OpenSpec proposals for substantial changes.
+- The book lives in the Gene repository under `docs/book/`. The standard library
+  reference is generated from the library declarations and their `.doc.gene`
+  sidecars. Change the source there, not the generated pages here.
 - Prefer Markdown (`.md`/`.mdx`) for long-form documentation and `.astro` files for interactive layouts or custom
   components.
 - Keep featured snippets runnable; from the workspace root you can validate them with:
   ```bash
   ./gene/bin/gene eval '<gene-code>'
   ```
+
+## Regenerating the documentation
+
+The generated documentation pages are committed because the website repository
+builds on its own in GitHub Actions. To refresh them after changing the book or
+standard library:
+
+```bash
+cd ../gene-new
+./bin/gene doc build
+cd ../website
+npm run sync-docs -- ../gene-new/build/docs
+```
+
+`sync-docs` copies the generated Markdown pages into `src/content/docs/`,
+rewrites their internal links to website URLs, updates
+`src/data/docs.json`, and publishes a site-link version of the generated
+`llms.txt` index at `/llms.txt`. Restart `npm run dev` if it was already
+running when the content collection changed.
 
 ## Deployment checklist
 

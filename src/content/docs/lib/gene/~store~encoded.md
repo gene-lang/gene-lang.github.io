@@ -1,0 +1,5 @@
+# $StoreEncoded
+
+```gene
+$StoreEncoded
+```

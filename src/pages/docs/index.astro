@@ -1,231 +1,296 @@
 ---
 import Layout from '../../layouts/Layout.astro';
+import docs from '../../data/docs.json';
 
-const sections = [
-	{
-		title: 'Language fundamentals',
-		description: 'Syntax, types, control flow, functions, closures, pattern matching, and macros.',
-		items: [
-			{ label: 'The Gene data structure & homoiconic design', href: '/docs/language/gene-type' },
-			{ label: 'Types, variables & operators', href: '/docs/language/types' },
-			{ label: 'Functions, closures & higher-order programming', href: '/docs/language/functions' },
-			{ label: 'Classes, inheritance & abstract methods', href: '/docs/language/classes' },
-			{ label: 'Enums, ranges & algebraic data types', href: '/docs/language/enums' },
-			{ label: 'Pseudo macros & the $caller_eval API', href: '/docs/language/macros' },
-		],
-	},
-	{
-		title: 'Advanced features',
-		description:
-			'Generators, async/await, AOP decorators, modules, nil-safe navigation, and gradual typing.',
-		items: [
-			{ label: 'Generators — fn* and yield', href: '/docs/advanced/generators' },
-			{ label: 'Async/await & futures', href: '/docs/advanced/async' },
-			{ label: 'AOP — before/around/after advices & aspects', href: '/docs/advanced/aop' },
-			{ label: 'Modules & namespaces', href: '/docs/advanced/modules' },
-			{ label: 'Nil-safe navigation & selectors', href: '/docs/advanced/nil-safety' },
-			{ label: 'Gradual typing & type annotations', href: '/docs/advanced/types' },
-		],
-	},
-	{
-		title: 'Runtime & architecture',
-		description:
-			'NaN-boxed VM internals, capability sandboxing, checkpoint/resume, threads, and WASM.',
-		items: [
-			{ label: 'NaN-boxed value system & bytecode VM', href: '/docs/runtime/vm' },
-			{ label: 'Capability-based sandboxing', href: '/docs/runtime/capabilities' },
-			{ label: 'Native threads & channels', href: '/docs/runtime/threads' },
-			{ label: 'Checkpoint & resume — VM state serialization', href: '/docs/runtime/checkpoint' },
-			{ label: 'Deterministic mode & seeded RNG', href: '/docs/runtime/deterministic' },
-			{ label: 'WASM build & browser playground', href: '/docs/runtime/wasm' },
-		],
-	},
-	{
-		title: 'Standard library',
-		description: 'Built-in functions, file I/O, string methods, and the tool calling API.',
-		items: [
-			{ label: 'Core — print, str, len, typeof, sqrt', href: '/docs/library/core' },
-			{ label: 'File I/O — capability-gated fs/* functions', href: '/docs/library/fs' },
-			{ label: 'Tool calling API', href: '/docs/library/tools' },
-			{ label: 'String methods', href: '/docs/library/strings' },
-		],
-	},
-];
+const firstChapter = docs.book[0];
+const commit = docs.source.commit ? docs.source.commit.slice(0, 8) : '';
+const totalPages = docs.source.pages.toLocaleString('en');
 ---
 
 <Layout
 	title="Gene Documentation"
-	description="Language guides, VM architecture, capability sandboxing, checkpoint/resume, and standard library references for the Gene programming language."
+	description="The Gene book and the generated standard library reference."
 >
-	<header class="page-header">
-		<h1>Documentation</h1>
-		<p>
-			Gene is an AI-native language with a NaN-boxed bytecode VM, homoiconic design, capability
-			sandboxing, generators, AOP decorators, and first-class async/await. The docs below cover the
-			full feature set.
+	<header class="docs-hero">
+		<p class="eyebrow">Documentation</p>
+		<h1>The Gene book and standard library</h1>
+		<p class="lead">
+			The book teaches Gene in reading order, one idea per section, and every example in it runs.
+			The reference documents the standard library name by name and is generated from the source.
 		</p>
-		<div class="callout">
-			<strong>Quick start</strong>
-			<span>
-				The authoritative feature reference is <code>examples/full.gene</code> in the repository — a
-				700-line runnable file that covers every language feature with inline comments.
-				Visit <a href="/examples">the Examples page</a> to run snippets live in your browser.
-			</span>
+		<div class="hero-actions">
+			<a class="button primary" href={`/docs/${firstChapter.slug}`}>Read the book</a>
+			<a class="button secondary" href="#reference">Browse the standard library</a>
 		</div>
+		<p class="meta">
+			{totalPages} generated pages ·
+			<a href="/llms.txt">Machine-readable index</a>
+			{commit && (
+				<>
+					· Generated from <code>{commit}</code>
+				</>
+			)}
+		</p>
 	</header>
 
-	<section class="section-list">
-		{sections.map((section) => (
-			<article class="section-card">
-				<h2>{section.title}</h2>
-				<p>{section.description}</p>
-				<ul>
-					{section.items.map((item) => (
-						<li>
-							<a href={item.href}>{item.label}</a>
-						</li>
-					))}
-				</ul>
-			</article>
-		))}
+	<section class="docs-section" id="book">
+		<div class="section-heading">
+			<h2>The book</h2>
+			<p>
+				Start with <a href={`/docs/${firstChapter.slug}`}>{firstChapter.title}</a>, then read the
+				chapters in order or jump to the topic you need.
+			</p>
+		</div>
+		<div class="book-grid">
+			{docs.book.map((chapter, index) => (
+				<article class="book-card">
+					<p class="chapter-number">Chapter {index + 1}</p>
+					<h3>
+						<a href={`/docs/${chapter.slug}`}>{chapter.title}</a>
+					</h3>
+					<p class="summary">{chapter.summary}</p>
+					{chapter.sections.length > 0 && (
+						<details>
+							<summary>{chapter.sections.length} sections</summary>
+							<ul>
+								{chapter.sections.map((section) => (
+									<li>
+										<a href={`/docs/${section.slug}`}>{section.title}</a>
+									</li>
+								))}
+							</ul>
+						</details>
+					)}
+				</article>
+			))}
+		</div>
+	</section>
+
+	<section class="docs-section" id="reference">
+		<div class="section-heading">
+			<h2>Standard library reference</h2>
+			<p>
+				Generated from the runtime's declarations and their documentation: every built-in function,
+				type, message, protocol, namespace, and error, grouped by purpose.
+			</p>
+		</div>
+		<div class="reference-groups">
+			{docs.groups.map((group) => (
+				<article class="reference-group">
+					<h3>{group.title}</h3>
+					<ul>
+						{group.items.map((item) => (
+							<li>
+								<a class="reference-title" href={`/docs/${item.slug}`}>
+									{item.title}
+								</a>
+								<span class="reference-summary">{item.summary}</span>
+							</li>
+						))}
+					</ul>
+				</article>
+			))}
+		</div>
 	</section>
 
 	<section class="contribute">
 		<h2>Help improve the docs</h2>
 		<p>
-			Found a gap? Open an issue or pull request. Contributions are welcome for tutorials,
-			examples, and architecture notes.
+			The book lives under <code>docs/book/</code> and the generated reference comes from the
+			standard library's declarations and <code>.doc.gene</code> sidecars in the Gene repository.
+			Found a gap? Open an issue or pull request.
 		</p>
-		<a class="button primary" href="https://github.com/gcao/genex" rel="noopener">Contribute on GitHub</a>
+		<a class="button primary" href="https://github.com/gene-lang/gene" rel="noopener">
+			Contribute on GitHub
+		</a>
 	</section>
 </Layout>
 
 <style>
-	.page-header {
+	.docs-hero {
 		display: grid;
 		gap: 1rem;
-		margin-bottom: 3rem;
+		margin-bottom: 3.5rem;
 	}
 
-	.page-header h1 {
+	.eyebrow {
 		margin: 0;
-		font-size: clamp(2.1rem, 3vw, 2.7rem);
-	}
-
-	.page-header p {
-		max-width: 50rem;
 		color: var(--color-muted);
-		margin: 0;
-	}
-
-	.callout {
-		display: grid;
-		gap: 0.35rem;
-		background: var(--color-surface);
-		border: 1px solid var(--color-border);
-		border-radius: 1rem;
-		padding: 1.2rem 1.5rem;
-		box-shadow: 0 16px 30px rgba(15, 23, 42, 0.15);
-		max-width: 50rem;
-	}
-
-	.callout strong {
-		font-size: 0.85rem;
-		letter-spacing: 0.08em;
+		font-size: 0.75rem;
+		font-weight: 700;
+		letter-spacing: 0.18em;
 		text-transform: uppercase;
-		color: var(--color-muted);
 	}
 
-	.callout span {
-		color: var(--color-muted);
-	}
-
-	.section-list {
-		display: grid;
-		gap: 1.5rem;
-	}
-
-	.section-card {
-		background: var(--color-surface);
-		border: 1px solid var(--color-border);
-		border-radius: 1.1rem;
-		padding: 1.7rem;
-		box-shadow: 0 20px 32px rgba(15, 23, 42, 0.12);
-		display: grid;
-		gap: 1rem;
-	}
-
-	.section-card h2 {
+	.docs-hero h1 {
 		margin: 0;
-		font-size: 1.5rem;
+		font-size: clamp(2.1rem, 3vw, 2.75rem);
+		line-height: 1.1;
 	}
 
-	.section-card p {
+	.lead {
 		margin: 0;
+		max-width: 48rem;
 		color: var(--color-muted);
+		font-size: 1.05rem;
 	}
 
-	.section-card ul {
-		list-style: none;
-		padding: 0;
-		margin: 0;
-		display: grid;
-		gap: 0.6rem;
-		columns: 2;
+	.hero-actions {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 0.85rem;
 	}
 
-	.section-card li {
-		break-inside: avoid;
-	}
-
-	.section-card li a {
-		color: var(--color-text);
-		display: inline-flex;
-		align-items: center;
-		gap: 0.35rem;
-		font-size: 0.95rem;
-	}
-
-	.section-card li a::after {
-		content: '→';
-		opacity: 0;
-		transform: translateX(-6px);
-		transition: opacity 0.15s ease, transform 0.15s ease;
-	}
-
-	.section-card li a:hover::after,
-	.section-card li a:focus-visible::after {
-		opacity: 1;
-		transform: translateX(0);
-	}
-
-	.contribute {
-		margin-top: 4rem;
-		display: grid;
-		gap: 1rem;
-		max-width: 40rem;
-	}
-
-	.contribute p {
+	.meta {
+		margin: 0.4rem 0 0;
 		color: var(--color-muted);
-		margin: 0;
+		font-size: 0.88rem;
 	}
 
 	.button {
+		display: inline-flex;
+		align-items: center;
+		justify-content: center;
+		border: 1px solid transparent;
 		border-radius: 999px;
 		padding: 0.65rem 1.6rem;
 		font-weight: 600;
-		display: inline-flex;
-		align-items: center;
-		border: 1px solid transparent;
+	}
+
+	.button.primary {
 		background: var(--color-accent);
 		color: white;
 		box-shadow: 0 12px 24px rgba(37, 99, 235, 0.2);
 	}
 
-	@media (max-width: 600px) {
-		.section-card ul {
-			columns: 1;
-		}
+	.button.secondary {
+		border-color: var(--color-border);
+		color: var(--color-text);
+	}
+
+	.docs-section {
+		scroll-margin-top: 6rem;
+		margin-bottom: 4rem;
+	}
+
+	.section-heading {
+		display: grid;
+		gap: 0.5rem;
+		margin-bottom: 1.5rem;
+	}
+
+	.section-heading h2 {
+		margin: 0;
+		font-size: clamp(1.5rem, 2.5vw, 1.9rem);
+	}
+
+	.section-heading p {
+		margin: 0;
+		max-width: 48rem;
+		color: var(--color-muted);
+	}
+
+	.book-grid {
+		display: grid;
+		grid-template-columns: repeat(auto-fit, minmax(255px, 1fr));
+		gap: 1rem;
+	}
+
+	.book-card,
+	.reference-group {
+		background: var(--color-surface);
+		border: 1px solid var(--color-border);
+		border-radius: 1rem;
+		padding: 1.25rem;
+		box-shadow: 0 14px 28px rgba(15, 23, 42, 0.1);
+	}
+
+	.chapter-number {
+		margin: 0 0 0.35rem;
+		color: var(--color-muted);
+		font-size: 0.75rem;
+		font-weight: 700;
+		letter-spacing: 0.1em;
+		text-transform: uppercase;
+	}
+
+	.book-card h3 {
+		margin: 0 0 0.5rem;
+		font-size: 1.18rem;
+	}
+
+	.summary {
+		margin: 0;
+		color: var(--color-muted);
+		font-size: 0.92rem;
+		line-height: 1.55;
+	}
+
+	details {
+		margin-top: 0.8rem;
+		font-size: 0.9rem;
+	}
+
+	summary {
+		cursor: pointer;
+		color: var(--color-accent);
+		font-weight: 600;
+	}
+
+	details ul {
+		margin: 0.55rem 0 0;
+		padding-left: 1.1rem;
+		display: grid;
+		gap: 0.3rem;
+	}
+
+	.reference-groups {
+		display: grid;
+		grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+		gap: 1rem;
+	}
+
+	.reference-group h3 {
+		margin: 0 0 0.75rem;
+		font-size: 1.1rem;
+	}
+
+	.reference-group ul {
+		list-style: none;
+		margin: 0;
+		padding: 0;
+		display: grid;
+		gap: 0.65rem;
+	}
+
+	.reference-group li {
+		display: grid;
+		gap: 0.15rem;
+	}
+
+	.reference-title {
+		font-weight: 600;
+	}
+
+	.reference-summary {
+		color: var(--color-muted);
+		font-size: 0.86rem;
+		line-height: 1.45;
+	}
+
+	.contribute {
+		display: grid;
+		gap: 0.75rem;
+		max-width: 44rem;
+	}
+
+	.contribute h2 {
+		margin: 0;
+		font-size: 1.45rem;
+	}
+
+	.contribute p {
+		margin: 0;
+		color: var(--color-muted);
 	}
 </style>

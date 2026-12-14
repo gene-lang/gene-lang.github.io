@@ -1,0 +1,7 @@
+# parse/ParseError.message
+
+```gene
+parse/ParseError.message [] : Str
+```
+
+**Inherited from:** [`Throwable.message`](/docs/lib/gene/~throwable/message)

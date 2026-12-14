@@ -1,0 +1,13 @@
+# $parse/parse_int
+
+```gene
+$parse/parse_int [text : Str ^radix : Int = 10] : Int
+```
+
+Reads an Int from `text`, ignoring surrounding whitespace, in base `^radix` (2..36, default 10; letters in either case are digits above 9). Example: `($parse/parse_int "ff" ^radix 16)` is `255` and `($parse/parse_int "-1010" ^radix 2)` is `-10`. Text that is not an integer in that base, or that overflows the Int range of a non-decimal radix, raises a `ParseError`; a radix outside 2..36 is a fault. `$str/from_int` writes the digits.
+
+**Errors:** ParseError
+
+**See also:** `gene/str/from_int`
+
+**Source:** `src/gene/lib/parse.doc.gene:10`
