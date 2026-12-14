@@ -12,4 +12,4 @@ The parent of failures a correct program can meet, such as a missing file or bad
 
 ## Messages
 
-- [Error.message](/docs/lib/gene/~error/message) — Inherited from `Throwable.message`. (119 B)
+- [Error.message](/docs/lib/gene/~error/message) — Inherited from `Throwable.message`.

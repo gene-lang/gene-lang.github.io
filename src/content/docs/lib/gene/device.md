@@ -6,4 +6,4 @@ Built in as `$device/…`.
 
 ## Functions
 
-- [$device/buffer](/docs/lib/gene/device/buffer) (44 B)
+- [$device/buffer](/docs/lib/gene/device/buffer)

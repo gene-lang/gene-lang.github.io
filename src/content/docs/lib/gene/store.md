@@ -6,14 +6,14 @@ Built in as `$store/…`.
 
 ## Types
 
-- [$store/StoreEncoded](/docs/lib/gene/store/~store~encoded) (54 B)
-- [$store/StoreError](/docs/lib/gene/store/~store~error) (164 B)
+- [$store/StoreEncoded](/docs/lib/gene/store/~store~encoded)
+- [$store/StoreError](/docs/lib/gene/store/~store~error)
 
 ## Protocols
 
-- [$store/Store](/docs/lib/gene/store/~store) (488 B)
+- [$store/Store](/docs/lib/gene/store/~store)
 
 ## Functions
 
-- [$store/encode](/docs/lib/gene/store/encode) (42 B)
-- [$store/native?](/docs/lib/gene/store/native~3f) (44 B)
+- [$store/encode](/docs/lib/gene/store/encode)
+- [$store/native?](/docs/lib/gene/store/native~3f)

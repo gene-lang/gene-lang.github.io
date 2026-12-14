@@ -21,121 +21,121 @@ Load a section or an entry, not a whole chapter or namespace.
 
 ## Book
 
-- [Overview](https://gene-lang.github.io/docs/book/overview) — Gene is a general-purpose, gradually typed language whose code and data share one… (1.9 KB)
-- [Getting started](https://gene-lang.github.io/docs/book/getting_started) — Builds Gene, evaluates expressions, and runs programs from files. (1.1 KB)
-- [Values and expressions](https://gene-lang.github.io/docs/book/values) — Covers Gene's basic values (numbers, text, symbols, booleans, and nil) and the… (1.5 KB)
-- [Names, bindings, and paths](https://gene-lang.github.io/docs/book/names) — Binds values to names, follows Gene's naming rules, reaches the standard library, and… (984 B)
-- [Control flow](https://gene-lang.github.io/docs/book/control_flow) — Covers grouping, conditionals, pattern matching, and loops. (844 B)
-- [Functions](https://gene-lang.github.io/docs/book/functions) — Defines functions, annotates them, passes optional, named, and rest arguments, and… (1.4 KB)
-- [Collections and streams](https://gene-lang.github.io/docs/book/collections) — Covers Lists, Maps, Sets, and nodes, the two families of operations that read them… (1.7 KB)
-- [Types, messages, and protocols](https://gene-lang.github.io/docs/book/types) — Declares record types, gives them behavior with messages, shares behavior across types… (1.2 KB)
-- [Errors](https://gene-lang.github.io/docs/book/errors) — Raises and handles errors, separates recoverable errors from defects, declares which… (1.2 KB)
-- [Modules and packages](https://gene-lang.github.io/docs/book/modules) — Splits a program into modules, imports names between them, and uses other packages as… (974 B)
-- [Input and output](https://gene-lang.github.io/docs/book/io) — Reads and writes files, works with paths, JSON, and CSV, runs other programs, reads… (1.1 KB)
-- [Tasks, channels, and actors](https://gene-lang.github.io/docs/book/concurrency) — Runs work concurrently with tasks, connects tasks with channels, keeps state in… (905 B)
-- [Code as data](https://gene-lang.github.io/docs/book/code_as_data) — Treats code as values: quoting it, building it with templates, generating it with… (1.2 KB)
-- [Testing](https://gene-lang.github.io/docs/book/testing) — Checks assumptions with assertions, writes test examples grouped with describe and it… (875 B)
-- [Gene on the web](https://gene-lang.github.io/docs/book/web) — Serves HTTP, calls HTTP services, builds HTML and CSS as data, and compiles Gene for… (960 B)
-- [Native code, builds, and deployment](https://gene-lang.github.io/docs/book/native) — Builds and installs applications, calls C libraries, and runs code you do not trust. (1002 B)
-- [Tools](https://gene-lang.github.io/docs/book/tools) — Covers the gene command, the tools for inspecting code, editor support, and logging. (892 B)
+- [Overview](https://gene-lang.github.io/docs/book/overview) — Gene is a general-purpose, gradually typed language whose code and data share one…
+- [Getting started](https://gene-lang.github.io/docs/book/getting_started) — Builds Gene, evaluates expressions, and runs programs from files.
+- [Values and expressions](https://gene-lang.github.io/docs/book/values) — Covers Gene's basic values (numbers, text, symbols, booleans, and nil) and the…
+- [Names, bindings, and paths](https://gene-lang.github.io/docs/book/names) — Binds values to names, follows Gene's naming rules, reaches the standard library, and…
+- [Control flow](https://gene-lang.github.io/docs/book/control_flow) — Covers grouping, conditionals, pattern matching, and loops.
+- [Functions](https://gene-lang.github.io/docs/book/functions) — Defines functions, annotates them, passes optional, named, and rest arguments, and…
+- [Collections and streams](https://gene-lang.github.io/docs/book/collections) — Covers Lists, Maps, Sets, and nodes, the two families of operations that read them…
+- [Types, messages, and protocols](https://gene-lang.github.io/docs/book/types) — Declares record types, gives them behavior with messages, shares behavior across types…
+- [Errors](https://gene-lang.github.io/docs/book/errors) — Raises and handles errors, separates recoverable errors from defects, declares which…
+- [Modules and packages](https://gene-lang.github.io/docs/book/modules) — Splits a program into modules, imports names between them, and uses other packages as…
+- [Input and output](https://gene-lang.github.io/docs/book/io) — Reads and writes files, works with paths, JSON, and CSV, runs other programs, reads…
+- [Tasks, channels, and actors](https://gene-lang.github.io/docs/book/concurrency) — Runs work concurrently with tasks, connects tasks with channels, keeps state in…
+- [Code as data](https://gene-lang.github.io/docs/book/code_as_data) — Treats code as values: quoting it, building it with templates, generating it with…
+- [Testing](https://gene-lang.github.io/docs/book/testing) — Checks assumptions with assertions, writes test examples grouped with describe and it…
+- [Gene on the web](https://gene-lang.github.io/docs/book/web) — Serves HTTP, calls HTTP services, builds HTML and CSS as data, and compiles Gene for…
+- [Native code, builds, and deployment](https://gene-lang.github.io/docs/book/native) — Builds and installs applications, calls C libraries, and runs code you do not trust.
+- [Tools](https://gene-lang.github.io/docs/book/tools) — Covers the gene command, the tools for inspecting code, editor support, and logging.
 
 ## Reference
 
 ### Built-in functions
 
-- [Built-in functions, types, and errors](https://gene-lang.github.io/docs/lib/gene) — The root namespace: built-in functions, root types, and the errors every program shares. (5.5 KB)
+- [Built-in functions, types, and errors](https://gene-lang.github.io/docs/lib/gene) — The root namespace: built-in functions, root types, and the errors every program shares.
 
 ### Text and parsing
 
-- [base64](https://gene-lang.github.io/docs/lib/gene/base64) — Base64 encoding and decoding for text and bytes. (242 B)
-- [output_kind](https://gene-lang.github.io/docs/lib/gene/output_kind) — Classifies displayed text as JSON, Gene source, Markdown, or plain text. (2.3 KB)
-- [parse](https://gene-lang.github.io/docs/lib/gene/parse) — Parsing helpers for integers and Gene source. (582 B)
-- [regex](https://gene-lang.github.io/docs/lib/gene/regex) — Regular expressions: matching, finding, replacing, and splitting. (408 B)
-- [str](https://gene-lang.github.io/docs/lib/gene/str) — String operations: searching, comparing, splitting and joining, replacing, trimming… (2.7 KB)
+- [base64](https://gene-lang.github.io/docs/lib/gene/base64) — Base64 encoding and decoding for text and bytes.
+- [output_kind](https://gene-lang.github.io/docs/lib/gene/output_kind) — Classifies displayed text as JSON, Gene source, Markdown, or plain text.
+- [parse](https://gene-lang.github.io/docs/lib/gene/parse) — Parsing helpers for integers and Gene source.
+- [regex](https://gene-lang.github.io/docs/lib/gene/regex) — Regular expressions: matching, finding, replacing, and splitting.
+- [str](https://gene-lang.github.io/docs/lib/gene/str) — String operations: searching, comparing, splitting and joining, replacing, trimming…
 
 ### Binary data
 
-- [binary](https://gene-lang.github.io/docs/lib/gene/binary) — Byte buffers and endian-aware reading and writing of fixed-width values. (1.5 KB)
-- [bit](https://gene-lang.github.io/docs/lib/gene/bit) — Bitwise operations on integers: and, or, xor, shifts, and complement. (380 B)
+- [binary](https://gene-lang.github.io/docs/lib/gene/binary) — Byte buffers and endian-aware reading and writing of fixed-width values.
+- [bit](https://gene-lang.github.io/docs/lib/gene/bit) — Bitwise operations on integers: and, or, xor, shifts, and complement.
 
 ### Data formats
 
-- [csv](https://gene-lang.github.io/docs/lib/gene/csv) — CSV rows and documents: encoding, parsing, and streaming readers. (903 B)
-- [json](https://gene-lang.github.io/docs/lib/gene/json) — JSON parsing and stringification. (397 B)
-- [serde](https://gene-lang.github.io/docs/lib/gene/serde) — Serialize Gene values to data and read them back. (719 B)
+- [csv](https://gene-lang.github.io/docs/lib/gene/csv) — CSV rows and documents: encoding, parsing, and streaming readers.
+- [json](https://gene-lang.github.io/docs/lib/gene/json) — JSON parsing and stringification.
+- [serde](https://gene-lang.github.io/docs/lib/gene/serde) — Serialize Gene values to data and read them back.
 
 ### Numbers and ordering
 
-- [math](https://gene-lang.github.io/docs/lib/gene/math) — Numeric functions: trigonometry, roots, rounding, min/max, and clamping. (2.9 KB)
-- [order](https://gene-lang.github.io/docs/lib/gene/order) — Ordering: comparison and stable sorting. (514 B)
+- [math](https://gene-lang.github.io/docs/lib/gene/math) — Numeric functions: trigonometry, roots, rounding, min/max, and clamping.
+- [order](https://gene-lang.github.io/docs/lib/gene/order) — Ordering: comparison and stable sorting.
 
 ### Collections
 
-- [list](https://gene-lang.github.io/docs/lib/gene/list) — Constructs mutable Lists. (212 B)
-- [node](https://gene-lang.github.io/docs/lib/gene/node) — Nodes: the shared representation of code and data. (477 B)
-- [stream](https://gene-lang.github.io/docs/lib/gene/stream) — Lazy Streams: pulling, mapping, filtering, taking, and closing. (607 B)
+- [list](https://gene-lang.github.io/docs/lib/gene/list) — Constructs mutable Lists.
+- [node](https://gene-lang.github.io/docs/lib/gene/node) — Nodes: the shared representation of code and data.
+- [stream](https://gene-lang.github.io/docs/lib/gene/stream) — Lazy Streams: pulling, mapping, filtering, taking, and closing.
 
 ### Files and the OS
 
-- [curses](https://gene-lang.github.io/docs/lib/gene/curses) — Terminal screens: opening a screen, drawing, reading events, and closing cleanly. (728 B)
-- [device](https://gene-lang.github.io/docs/lib/gene/device) — Device buffers for native and GPU work. (180 B)
-- [device/Buffer](https://gene-lang.github.io/docs/lib/gene/device/~buffer) — A typed device buffer with a backend, element type, and length. (353 B)
-- [fs](https://gene-lang.github.io/docs/lib/gene/fs) — Filesystem operations: reading, writing, directories, links, metadata, locking, and… (2.7 KB)
-- [io](https://gene-lang.github.io/docs/lib/gene/io) — Reader and writer protocols and the helpers that copy, flush, and open streams. (1.3 KB)
-- [io/testing](https://gene-lang.github.io/docs/lib/gene/io/testing) — In-memory readers and writers for testing I/O code. (557 B)
-- [os](https://gene-lang.github.io/docs/lib/gene/os) — Operating-system access: environment, processes, signals, clocks, and standard input. (1.9 KB)
-- [path](https://gene-lang.github.io/docs/lib/gene/path) — Path strings: joining, normalization, parents, extensions, and relative paths. (760 B)
-- [terminal](https://gene-lang.github.io/docs/lib/gene/terminal) — Interactive terminals: sessions, input, output, resizing, signals, and stopping. (1.1 KB)
+- [curses](https://gene-lang.github.io/docs/lib/gene/curses) — Terminal screens: opening a screen, drawing, reading events, and closing cleanly.
+- [device](https://gene-lang.github.io/docs/lib/gene/device) — Device buffers for native and GPU work.
+- [device/Buffer](https://gene-lang.github.io/docs/lib/gene/device/~buffer) — A typed device buffer with a backend, element type, and length.
+- [fs](https://gene-lang.github.io/docs/lib/gene/fs) — Filesystem operations: reading, writing, directories, links, metadata, locking, and…
+- [io](https://gene-lang.github.io/docs/lib/gene/io) — Reader and writer protocols and the helpers that copy, flush, and open streams.
+- [io/testing](https://gene-lang.github.io/docs/lib/gene/io/testing) — In-memory readers and writers for testing I/O code.
+- [os](https://gene-lang.github.io/docs/lib/gene/os) — Operating-system access: environment, processes, signals, clocks, and standard input.
+- [path](https://gene-lang.github.io/docs/lib/gene/path) — Path strings: joining, normalization, parents, extensions, and relative paths.
+- [terminal](https://gene-lang.github.io/docs/lib/gene/terminal) — Interactive terminals: sessions, input, output, resizing, signals, and stopping.
 
 ### Time
 
-- [temporal](https://gene-lang.github.io/docs/lib/gene/temporal) — Date and time arithmetic, RFC 3339 parsing and formatting, and time-zone conversion. (692 B)
+- [temporal](https://gene-lang.github.io/docs/lib/gene/temporal) — Date and time arithmetic, RFC 3339 parsing and formatting, and time-zone conversion.
 
 ### Networking and the web
 
-- [css](https://gene-lang.github.io/docs/lib/gene/css) — CSS as data: rules, declarations, classes, keyframes, media queries, and scoped rendering. (896 B)
-- [html](https://gene-lang.github.io/docs/lib/gene/html) — HTML nodes, escaping, and rendering. (338 B)
-- [net](https://gene-lang.github.io/docs/lib/gene/net) — Low-level TCP helpers. (226 B)
-- [net/http](https://gene-lang.github.io/docs/lib/gene/net/http) — HTTP servers, requests, responses, routing, streaming, and WebSockets. (1.7 KB)
-- [net/http_client](https://gene-lang.github.io/docs/lib/gene/net/http_client) — HTTP clients: one-shot requests, streaming, and reusable connections. (704 B)
-- [url](https://gene-lang.github.io/docs/lib/gene/url) — URL components and query-string encoding and decoding. (428 B)
-- [web](https://gene-lang.github.io/docs/lib/gene/web) — The web profile: assets, URLs, scripts, stylesheets, and published routes. (612 B)
+- [css](https://gene-lang.github.io/docs/lib/gene/css) — CSS as data: rules, declarations, classes, keyframes, media queries, and scoped rendering.
+- [html](https://gene-lang.github.io/docs/lib/gene/html) — HTML nodes, escaping, and rendering.
+- [net](https://gene-lang.github.io/docs/lib/gene/net) — Low-level TCP helpers.
+- [net/http](https://gene-lang.github.io/docs/lib/gene/net/http) — HTTP servers, requests, responses, routing, streaming, and WebSockets.
+- [net/http_client](https://gene-lang.github.io/docs/lib/gene/net/http_client) — HTTP clients: one-shot requests, streaming, and reusable connections.
+- [url](https://gene-lang.github.io/docs/lib/gene/url) — URL components and query-string encoding and decoding.
+- [web](https://gene-lang.github.io/docs/lib/gene/web) — The web profile: assets, URLs, scripts, stylesheets, and published routes.
 
 ### Concurrency and events
 
-- [actor](https://gene-lang.github.io/docs/lib/gene/actor) — Actors: stateful processes that handle one message at a time and return a next-state step. (563 B)
-- [event](https://gene-lang.github.io/docs/lib/gene/event) — Typed event buses, subscriptions, and event sinks. (1.3 KB)
-- [sync](https://gene-lang.github.io/docs/lib/gene/sync) — Synchronization primitives such as a gate and tracked work. (255 B)
+- [actor](https://gene-lang.github.io/docs/lib/gene/actor) — Actors: stateful processes that handle one message at a time and return a next-state step.
+- [event](https://gene-lang.github.io/docs/lib/gene/event) — Typed event buses, subscriptions, and event sinks.
+- [sync](https://gene-lang.github.io/docs/lib/gene/sync) — Synchronization primitives such as a gate and tracked work.
 
 ### Storage
 
-- [db](https://gene-lang.github.io/docs/lib/gene/db) — The Db protocol that database clients implement, and DbError. (255 B)
-- [db/postgres](https://gene-lang.github.io/docs/lib/gene/db/postgres) — A PostgreSQL database client that implements the Db protocol. (420 B)
-- [db/sqlite](https://gene-lang.github.io/docs/lib/gene/db/sqlite) — A SQLite database client that implements the Db protocol. (711 B)
-- [store](https://gene-lang.github.io/docs/lib/gene/store) — The Store protocol for key-value stores, and StoreError. (430 B)
-- [store/fs](https://gene-lang.github.io/docs/lib/gene/store/fs) — A filesystem-backed key-value store. (536 B)
-- [store/sqlite](https://gene-lang.github.io/docs/lib/gene/store/sqlite) — A SQLite-backed key-value store. (374 B)
+- [db](https://gene-lang.github.io/docs/lib/gene/db) — The Db protocol that database clients implement, and DbError.
+- [db/postgres](https://gene-lang.github.io/docs/lib/gene/db/postgres) — A PostgreSQL database client that implements the Db protocol.
+- [db/sqlite](https://gene-lang.github.io/docs/lib/gene/db/sqlite) — A SQLite database client that implements the Db protocol.
+- [store](https://gene-lang.github.io/docs/lib/gene/store) — The Store protocol for key-value stores, and StoreError.
+- [store/fs](https://gene-lang.github.io/docs/lib/gene/store/fs) — A filesystem-backed key-value store.
+- [store/sqlite](https://gene-lang.github.io/docs/lib/gene/store/sqlite) — A SQLite-backed key-value store.
 
 ### Security
 
-- [crypto](https://gene-lang.github.io/docs/lib/gene/crypto) — Cryptographic helpers: SHA-256, constant-time equality, and random hex. (354 B)
+- [crypto](https://gene-lang.github.io/docs/lib/gene/crypto) — Cryptographic helpers: SHA-256, constant-time equality, and random hex.
 
 ### Runtime and tooling
 
-- [docs](https://gene-lang.github.io/docs/lib/gene/docs) — Read the generated documentation corpus: the index, a page, a page's children, or… (960 B)
-- [log](https://gene-lang.github.io/docs/lib/gene/log) — Structured logging: levels, loggers, child loggers, and configurable sinks. (1.1 KB)
-- [repl](https://gene-lang.github.io/docs/lib/gene/repl) — REPL sessions: opening, evaluating, binding, formatting, and closing. (689 B)
-- [runtime](https://gene-lang.github.io/docs/lib/gene/runtime) — Runtime reflection and control: declarations, signatures, messages, modules, and… (1.6 KB)
-- [test](https://gene-lang.github.io/docs/lib/gene/test) — The test framework: assertions, groups, examples, hooks, and running suites. (1.4 KB)
+- [docs](https://gene-lang.github.io/docs/lib/gene/docs) — Read the generated documentation corpus: the index, a page, a page's children, or…
+- [log](https://gene-lang.github.io/docs/lib/gene/log) — Structured logging: levels, loggers, child loggers, and configurable sinks.
+- [repl](https://gene-lang.github.io/docs/lib/gene/repl) — REPL sessions: opening, evaluating, binding, formatting, and closing.
+- [runtime](https://gene-lang.github.io/docs/lib/gene/runtime) — Runtime reflection and control: declarations, signatures, messages, modules, and…
+- [test](https://gene-lang.github.io/docs/lib/gene/test) — The test framework: assertions, groups, examples, hooks, and running suites.
 
 ### Packages and native code
 
-- [C](https://gene-lang.github.io/docs/lib/gene/~c) — C types for FFI signatures (C/Int, C/UInt, C/Float, C/Double, C/CStr, C/Ptr, and the… (390 B)
-- [aot](https://gene-lang.github.io/docs/lib/gene/aot) — Loads modules compiled ahead of time to native code. (190 B)
-- [ffi](https://gene-lang.github.io/docs/lib/gene/ffi) — Load shared libraries and bind their C functions as native callables. (431 B)
-- [ffi/Library](https://gene-lang.github.io/docs/lib/gene/ffi/~library) — A loaded shared library and its bound functions. (310 B)
-- [native/ingress](https://gene-lang.github.io/docs/lib/gene/native/ingress) — Native ingress subscriptions and their status. (292 B)
-- [pkg](https://gene-lang.github.io/docs/lib/gene/pkg) — The package model: manifests, dependencies, materialized resources, and native products. (767 B)
+- [C](https://gene-lang.github.io/docs/lib/gene/~c) — C types for FFI signatures (C/Int, C/UInt, C/Float, C/Double, C/CStr, C/Ptr, and the…
+- [aot](https://gene-lang.github.io/docs/lib/gene/aot) — Loads modules compiled ahead of time to native code.
+- [ffi](https://gene-lang.github.io/docs/lib/gene/ffi) — Load shared libraries and bind their C functions as native callables.
+- [ffi/Library](https://gene-lang.github.io/docs/lib/gene/ffi/~library) — A loaded shared library and its bound functions.
+- [native/ingress](https://gene-lang.github.io/docs/lib/gene/native/ingress) — Native ingress subscriptions and their status.
+- [pkg](https://gene-lang.github.io/docs/lib/gene/pkg) — The package model: manifests, dependencies, materialized resources, and native products.
 
 ### Packages (experimental)
 

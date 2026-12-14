@@ -6,8 +6,8 @@ Built in as `$native/ingress/…`.
 
 ## Types
 
-- [$native/ingress/Subscription](/docs/lib/gene/native/ingress/~subscription) (206 B)
+- [$native/ingress/Subscription](/docs/lib/gene/native/ingress/~subscription)
 
 ## Functions
 
-- [$native/ingress/open](/docs/lib/gene/native/ingress/open) (56 B)
+- [$native/ingress/open](/docs/lib/gene/native/ingress/open)

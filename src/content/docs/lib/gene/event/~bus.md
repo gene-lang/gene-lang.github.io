@@ -12,9 +12,9 @@ An event bus: `($event/Bus)` makes one, `.subscribe` registers a handler for an 
 
 ## Messages
 
-- [event/Bus.close](/docs/lib/gene/event/~bus/close) (46 B)
-- [event/Bus.closed?](/docs/lib/gene/event/~bus/closed~3f) (50 B)
-- [event/Bus.emit](/docs/lib/gene/event/~bus/emit) (44 B)
-- [event/Bus.publish](/docs/lib/gene/event/~bus/publish) (50 B)
-- [event/Bus.subscribe](/docs/lib/gene/event/~bus/subscribe) (54 B)
-- [event/Bus.subscription_count](/docs/lib/gene/event/~bus/subscription_count) (72 B)
+- [event/Bus.close](/docs/lib/gene/event/~bus/close)
+- [event/Bus.closed?](/docs/lib/gene/event/~bus/closed~3f)
+- [event/Bus.emit](/docs/lib/gene/event/~bus/emit)
+- [event/Bus.publish](/docs/lib/gene/event/~bus/publish)
+- [event/Bus.subscribe](/docs/lib/gene/event/~bus/subscribe)
+- [event/Bus.subscription_count](/docs/lib/gene/event/~bus/subscription_count)

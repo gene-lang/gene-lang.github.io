@@ -6,14 +6,14 @@ and explains how these docs are organized.
 
 ## Sections
 
-- [What Gene is](/docs/book/overview/what_gene_is) — Gene is a general-purpose language implemented in Nim. (569 B)
-- [A first program](/docs/book/overview/a_first_program) — This program keeps the titles of the unfinished items in a todo list: (1.1 KB)
-- [Code is data](/docs/book/overview/code_is_data) — A node has a head, named properties, and positional body items. (389 B)
-- [Types and messages](/docs/book/overview/types_and_messages) — A type can carry behavior. (397 B)
-- [Absence](/docs/book/overview/absence) — nil is the one value that means "nothing here". (611 B)
-- [Tasks](/docs/book/overview/tasks) — A scope owns the tasks spawned inside it. (356 B)
-- [Macros](/docs/book/overview/macros) — A macro runs ordinary Gene code at compile time and returns the code to put in its place. (301 B)
-- [How these docs work](/docs/book/overview/how_these_docs_work) — The docs have two parts. (273 B)
+- [What Gene is](/docs/book/overview/what_gene_is) — Gene is a general-purpose language implemented in Nim.
+- [A first program](/docs/book/overview/a_first_program) — This program keeps the titles of the unfinished items in a todo list:
+- [Code is data](/docs/book/overview/code_is_data) — A node has a head, named properties, and positional body items.
+- [Types and messages](/docs/book/overview/types_and_messages) — A type can carry behavior.
+- [Absence](/docs/book/overview/absence) — nil is the one value that means "nothing here".
+- [Tasks](/docs/book/overview/tasks) — A scope owns the tasks spawned inside it.
+- [Macros](/docs/book/overview/macros) — A macro runs ordinary Gene code at compile time and returns the code to put in its place.
+- [How these docs work](/docs/book/overview/how_these_docs_work) — The docs have two parts.
 
 ## How to read these docs
 

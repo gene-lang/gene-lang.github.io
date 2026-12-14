@@ -6,4 +6,4 @@ Built in as `$aot/…`.
 
 ## Functions
 
-- [$aot/load](/docs/lib/gene/aot/load) (34 B)
+- [$aot/load](/docs/lib/gene/aot/load)

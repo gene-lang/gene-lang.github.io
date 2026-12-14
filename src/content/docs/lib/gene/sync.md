@@ -6,5 +6,5 @@ Built in as `$sync/…`.
 
 ## Functions
 
-- [gene/sync/gate](/docs/lib/gene/sync/gate) (87 B)
-- [gene/sync/track](/docs/lib/gene/sync/track) (113 B)
+- [gene/sync/gate](/docs/lib/gene/sync/gate)
+- [gene/sync/track](/docs/lib/gene/sync/track)

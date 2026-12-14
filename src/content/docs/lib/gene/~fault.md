@@ -12,4 +12,4 @@ The parent of defects, such as `TypeFault`, `MessageFault`, `AssertionFault`, an
 
 ## Messages
 
-- [Fault.message](/docs/lib/gene/~fault/message) — Inherited from `Throwable.message`. (119 B)
+- [Fault.message](/docs/lib/gene/~fault/message) — Inherited from `Throwable.message`.

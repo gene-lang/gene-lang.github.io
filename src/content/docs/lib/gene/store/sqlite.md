@@ -6,13 +6,13 @@ Built in as `$store/sqlite/…`.
 
 ## Types
 
-- [$store/sqlite/SqliteStore](/docs/lib/gene/store/sqlite/~sqlite~store) (66 B)
-- [$store/sqlite/StoreError](/docs/lib/gene/store/sqlite/~store~error) (185 B)
+- [$store/sqlite/SqliteStore](/docs/lib/gene/store/sqlite/~sqlite~store)
+- [$store/sqlite/StoreError](/docs/lib/gene/store/sqlite/~store~error)
 
 ## Protocols
 
-- [$store/sqlite/Store](/docs/lib/gene/store/sqlite/~store) (899 B)
+- [$store/sqlite/Store](/docs/lib/gene/store/sqlite/~store)
 
 ## Functions
 
-- [$store/sqlite/open](/docs/lib/gene/store/sqlite/open) (52 B)
+- [$store/sqlite/open](/docs/lib/gene/store/sqlite/open)

@@ -6,4 +6,4 @@ $NativeLibraryError
 
 ## Messages
 
-- [NativeLibraryError.message](/docs/lib/gene/~native~library~error/message) — Inherited from `Throwable.message`. (145 B)
+- [NativeLibraryError.message](/docs/lib/gene/~native~library~error/message) — Inherited from `Throwable.message`.

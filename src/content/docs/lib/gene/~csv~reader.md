@@ -6,4 +6,4 @@ $CsvReader
 
 ## Messages
 
-- [CsvReader.next](/docs/lib/gene/~csv~reader/next) (44 B)
+- [CsvReader.next](/docs/lib/gene/~csv~reader/next)

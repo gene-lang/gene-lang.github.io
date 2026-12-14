@@ -6,11 +6,11 @@ Built in as `$url/…`.
 
 ## Types
 
-- [$url/UrlError](/docs/lib/gene/url/~url~error) (150 B)
+- [$url/UrlError](/docs/lib/gene/url/~url~error)
 
 ## Functions
 
-- [$url/decode_component](/docs/lib/gene/url/decode_component) (58 B)
-- [$url/encode_component](/docs/lib/gene/url/encode_component) (58 B)
-- [$url/format_query](/docs/lib/gene/url/format_query) (50 B)
-- [$url/parse_query](/docs/lib/gene/url/parse_query) (48 B)
+- [$url/decode_component](/docs/lib/gene/url/decode_component)
+- [$url/encode_component](/docs/lib/gene/url/encode_component)
+- [$url/format_query](/docs/lib/gene/url/format_query)
+- [$url/parse_query](/docs/lib/gene/url/parse_query)

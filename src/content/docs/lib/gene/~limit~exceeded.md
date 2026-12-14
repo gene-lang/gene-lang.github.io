@@ -6,4 +6,4 @@ $LimitExceeded
 
 ## Messages
 
-- [LimitExceeded.message](/docs/lib/gene/~limit~exceeded/message) — Inherited from `Throwable.message`. (135 B)
+- [LimitExceeded.message](/docs/lib/gene/~limit~exceeded/message) — Inherited from `Throwable.message`.

@@ -6,8 +6,8 @@ Built in as `$db/…`.
 
 ## Types
 
-- [$db/DbError](/docs/lib/gene/db/~db~error) (143 B)
+- [$db/DbError](/docs/lib/gene/db/~db~error)
 
 ## Protocols
 
-- [$db/Db](/docs/lib/gene/db/~db) (327 B)
+- [$db/Db](/docs/lib/gene/db/~db)

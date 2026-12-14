@@ -6,5 +6,5 @@ Built in as `$net/…`.
 
 ## Functions
 
-- [$net/tcp_read_text_async](/docs/lib/gene/net/tcp_read_text_async) (64 B)
-- [$net/tcp_write_text_async](/docs/lib/gene/net/tcp_write_text_async) (66 B)
+- [$net/tcp_read_text_async](/docs/lib/gene/net/tcp_read_text_async)
+- [$net/tcp_write_text_async](/docs/lib/gene/net/tcp_write_text_async)

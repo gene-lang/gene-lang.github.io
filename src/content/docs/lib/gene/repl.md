@@ -6,17 +6,17 @@ Built in as `$repl/…`.
 
 ## Types
 
-- [$repl/Session](/docs/lib/gene/repl/~session) (42 B)
+- [$repl/Session](/docs/lib/gene/repl/~session)
 
 ## Functions
 
-- [$repl/bind](/docs/lib/gene/repl/bind) (36 B)
-- [$repl/close](/docs/lib/gene/repl/close) (38 B)
-- [$repl/discard_pending](/docs/lib/gene/repl/discard_pending) (58 B)
-- [$repl/eval](/docs/lib/gene/repl/eval) (36 B)
-- [$repl/eval_guard_begin](/docs/lib/gene/repl/eval_guard_begin) (60 B)
-- [$repl/eval_guard_end](/docs/lib/gene/repl/eval_guard_end) (56 B)
-- [$repl/eval_source](/docs/lib/gene/repl/eval_source) (50 B)
-- [$repl/format](/docs/lib/gene/repl/format) (40 B)
-- [$repl/open](/docs/lib/gene/repl/open) (36 B)
-- [$repl/run](/docs/lib/gene/repl/run) (34 B)
+- [$repl/bind](/docs/lib/gene/repl/bind)
+- [$repl/close](/docs/lib/gene/repl/close)
+- [$repl/discard_pending](/docs/lib/gene/repl/discard_pending)
+- [$repl/eval](/docs/lib/gene/repl/eval)
+- [$repl/eval_guard_begin](/docs/lib/gene/repl/eval_guard_begin)
+- [$repl/eval_guard_end](/docs/lib/gene/repl/eval_guard_end)
+- [$repl/eval_source](/docs/lib/gene/repl/eval_source)
+- [$repl/format](/docs/lib/gene/repl/format)
+- [$repl/open](/docs/lib/gene/repl/open)
+- [$repl/run](/docs/lib/gene/repl/run)

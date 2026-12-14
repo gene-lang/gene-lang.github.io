@@ -12,4 +12,4 @@ The parent of every raised value, with its two branches `Error` and `Fault`; `.m
 
 ## Messages
 
-- [Throwable.message](/docs/lib/gene/~throwable/message) (59 B)
+- [Throwable.message](/docs/lib/gene/~throwable/message)

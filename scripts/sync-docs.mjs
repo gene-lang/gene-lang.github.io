@@ -248,6 +248,10 @@ function repoLink(sourceRelativePath, target) {
 }
 
 const warnings = [];
+// The generated index and page listings end each row with the page size for
+// the AI-facing corpus. On the website the size is noise.
+const stripPageSize = (line) => line.replace(/ \([0-9.]+ (?:B|KB|MB|GB)\)$/, '');
+
 function rewriteLinks(text, id, relativePath) {
 	const lines = text.split('\n');
 	let fence = false;
@@ -258,7 +262,7 @@ function rewriteLinks(text, id, relativePath) {
 				return line;
 			}
 			if (fence) return line;
-			return line.replace(/\]\(([^)\n]+)\)/g, (whole, target) => {
+			const rewritten = line.replace(/\]\(([^)\n]+)\)/g, (whole, target) => {
 				if (/^(https?:|mailto:)/.test(target) || target.startsWith('#')) return whole;
 				const hashAt = target.indexOf('#');
 				const anchor = hashAt >= 0 ? target.slice(hashAt) : '';
@@ -274,6 +278,7 @@ function rewriteLinks(text, id, relativePath) {
 				warnings.push(`${id}: unresolved link ${target}`);
 				return whole;
 			});
+			return rewritten.startsWith('- [') ? stripPageSize(rewritten) : rewritten;
 		})
 		.join('\n');
 }
@@ -358,8 +363,8 @@ for (const page of manifestById.values()) {
 function rewriteIndexLinks(text) {
 	return text
 		.split('\n')
-		.map((line) =>
-			line.replace(/\]\(([^)\n]+)\)/g, (whole, target) => {
+		.map((line) => {
+			const rewritten = line.replace(/\]\(([^)\n]+)\)/g, (whole, target) => {
 				if (target.startsWith('md/') && target.endsWith('.md')) {
 					const id = target.slice(3, -3);
 					if (manifestById.has(id)) return `](${siteOrigin}${pageUrl(id)})`;
@@ -368,8 +373,9 @@ function rewriteIndexLinks(text) {
 					return `](${repoUrl}/blob/main/${target.slice(6)})`;
 				}
 				return whole;
-			}),
-		)
+			});
+			return rewritten.startsWith('- [') ? stripPageSize(rewritten) : rewritten;
+		})
 		.join('\n');
 }
 

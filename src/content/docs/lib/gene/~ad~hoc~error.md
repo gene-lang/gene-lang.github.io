@@ -12,4 +12,4 @@ The Error that `(fail "text")` raises; `(fail "text")` is short for `(fail (AdHo
 
 ## Messages
 
-- [AdHocError.message](/docs/lib/gene/~ad~hoc~error/message) — Inherited from `Throwable.message`. (129 B)
+- [AdHocError.message](/docs/lib/gene/~ad~hoc~error/message) — Inherited from `Throwable.message`.

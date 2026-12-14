@@ -6,5 +6,5 @@ Built in as `$C/…`.
 
 ## Functions
 
-- [$C/close](/docs/lib/gene/~c/close) (32 B)
-- [$C/closed?](/docs/lib/gene/~c/closed~3f) (36 B)
+- [$C/close](/docs/lib/gene/~c/close)
+- [$C/closed?](/docs/lib/gene/~c/closed~3f)

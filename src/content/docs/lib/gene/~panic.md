@@ -12,4 +12,4 @@ The Fault that `panic` raises, carrying its value.
 
 ## Messages
 
-- [Panic.message](/docs/lib/gene/~panic/message) — Inherited from `Throwable.message`. (119 B)
+- [Panic.message](/docs/lib/gene/~panic/message) — Inherited from `Throwable.message`.

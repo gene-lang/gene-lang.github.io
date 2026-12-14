@@ -12,4 +12,4 @@ The Fault a failed `$assert` or `$test` assertion raises.
 
 ## Messages
 
-- [AssertionFault.message](/docs/lib/gene/~assertion~fault/message) — Inherited from `Throwable.message`. (137 B)
+- [AssertionFault.message](/docs/lib/gene/~assertion~fault/message) — Inherited from `Throwable.message`.

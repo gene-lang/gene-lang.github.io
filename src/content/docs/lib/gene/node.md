@@ -6,9 +6,9 @@ Built in as `$node/…`.
 
 ## Functions
 
-- [$node/body](/docs/lib/gene/node/body) — Returns a node's positional body items as a List. (394 B)
-- [$node/declarations](/docs/lib/gene/node/declarations) (52 B)
-- [$node/head](/docs/lib/gene/node/head) — Returns a node's head. (361 B)
-- [$node/meta](/docs/lib/gene/node/meta) (36 B)
-- [$node/props](/docs/lib/gene/node/props) (38 B)
-- [$node/rebuild](/docs/lib/gene/node/rebuild) (42 B)
+- [$node/body](/docs/lib/gene/node/body) — Returns a node's positional body items as a List.
+- [$node/declarations](/docs/lib/gene/node/declarations)
+- [$node/head](/docs/lib/gene/node/head) — Returns a node's head.
+- [$node/meta](/docs/lib/gene/node/meta)
+- [$node/props](/docs/lib/gene/node/props)
+- [$node/rebuild](/docs/lib/gene/node/rebuild)
