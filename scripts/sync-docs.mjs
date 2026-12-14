@@ -191,7 +191,7 @@ function parseIndex(text) {
 			}
 			continue;
 		}
-		const match = line.match(/^- \[(.+?)\]\((.+?)\)(?: — (.*?))? \(([^)]+)\)$/);
+		const match = line.match(/^- \[(.+?)\]\((.+?)\)(?: — (.*))?$/);
 		if (!match) continue;
 		const [, title, link, summary] = match;
 		if (!link.startsWith('md/') || !link.endsWith('.md')) continue;
@@ -248,10 +248,6 @@ function repoLink(sourceRelativePath, target) {
 }
 
 const warnings = [];
-// The generated index and page listings end each row with the page size for
-// the AI-facing corpus. On the website the size is noise.
-const stripPageSize = (line) => line.replace(/ \([0-9.]+ (?:B|KB|MB|GB)\)$/, '');
-
 function rewriteLinks(text, id, relativePath) {
 	const lines = text.split('\n');
 	let fence = false;
@@ -278,7 +274,7 @@ function rewriteLinks(text, id, relativePath) {
 				warnings.push(`${id}: unresolved link ${target}`);
 				return whole;
 			});
-			return rewritten.startsWith('- [') ? stripPageSize(rewritten) : rewritten;
+			return rewritten;
 		})
 		.join('\n');
 }
@@ -374,7 +370,7 @@ function rewriteIndexLinks(text) {
 				}
 				return whole;
 			});
-			return rewritten.startsWith('- [') ? stripPageSize(rewritten) : rewritten;
+			return rewritten;
 		})
 		.join('\n');
 }

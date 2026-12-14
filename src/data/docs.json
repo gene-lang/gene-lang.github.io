@@ -1,7 +1,7 @@
 {
   "source": {
-    "commit": "268a56b985a2b2ea3032dc6b8d2345d649e45e00",
-    "pages": 1275,
+    "commit": "2ce22233563072a4d06b2f9e7ef02a2e892c91b6",
+    "pages": 1276,
     "bookChapters": 17,
     "referenceGroups": 14
   },
@@ -11,7 +11,7 @@
       "slug": "book/overview",
       "title": "Overview",
       "summary": "Gene is a general-purpose, gradually typed language whose code and data share one representation. This chapter tours the language in a few short programs and explains how these docs are organized.",
-      "size": 1949,
+      "size": 1884,
       "sections": [
         {
           "id": "book/overview/what_gene_is",
@@ -76,7 +76,7 @@
       "slug": "book/getting_started",
       "title": "Getting started",
       "summary": "This chapter builds Gene, evaluates expressions, and runs programs from files.",
-      "size": 1104,
+      "size": 1048,
       "sections": [
         {
           "id": "book/getting_started/building_gene",
@@ -134,7 +134,7 @@
       "slug": "book/values",
       "title": "Values and expressions",
       "summary": "This chapter covers Gene's basic values (numbers, text, symbols, booleans, and nil) and the expressions that combine them.",
-      "size": 1557,
+      "size": 1466,
       "sections": [
         {
           "id": "book/values/expressions",
@@ -220,7 +220,7 @@
       "slug": "book/names",
       "title": "Names, bindings, and paths",
       "summary": "This chapter binds values to names, follows Gene's naming rules, reaches the standard library, and reads through data with paths.",
-      "size": 984,
+      "size": 925,
       "sections": [
         {
           "id": "book/names/bindings",
@@ -278,7 +278,7 @@
       "slug": "book/control_flow",
       "title": "Control flow",
       "summary": "This chapter covers grouping, conditionals, pattern matching, and loops. Each of them is an expression with a value.",
-      "size": 844,
+      "size": 793,
       "sections": [
         {
           "id": "book/control_flow/grouping_with_do",
@@ -329,7 +329,7 @@
       "slug": "book/functions",
       "title": "Functions",
       "summary": "This chapter defines functions, annotates them, passes optional, named, and rest arguments, and describes functions as values.",
-      "size": 1413,
+      "size": 1340,
       "sections": [
         {
           "id": "book/functions/defining_functions",
@@ -401,7 +401,7 @@
       "slug": "book/collections",
       "title": "Collections and streams",
       "summary": "This chapter covers Lists, Maps, Sets, and nodes, the two families of operations that read them, and the pipelines and Streams that transform them.",
-      "size": 1773,
+      "size": 1667,
       "sections": [
         {
           "id": "book/collections/lists",
@@ -501,7 +501,7 @@
       "slug": "book/types",
       "title": "Types, messages, and protocols",
       "summary": "This chapter declares record types, gives them behavior with messages, shares behavior across types with protocols, and covers inheritance, enums, and the type expressions used in annotations.",
-      "size": 1219,
+      "size": 1151,
       "sections": [
         {
           "id": "book/types/declaring_a_type",
@@ -566,7 +566,7 @@
       "slug": "book/errors",
       "title": "Errors",
       "summary": "This chapter raises and handles errors, separates recoverable errors from defects, declares which errors a function may raise, and chooses how strictly that is checked.",
-      "size": 1273,
+      "size": 1205,
       "sections": [
         {
           "id": "book/errors/raising_an_error",
@@ -631,7 +631,7 @@
       "slug": "book/modules",
       "title": "Modules and packages",
       "summary": "This chapter splits a program into modules, imports names between them, and uses other packages as dependencies.",
-      "size": 974,
+      "size": 924,
       "sections": [
         {
           "id": "book/modules/modules",
@@ -682,7 +682,7 @@
       "slug": "book/io",
       "title": "Input and output",
       "summary": "This chapter reads and writes files, works with paths, JSON, and CSV, runs other programs, reads standard input, and stores data in SQLite.",
-      "size": 1104,
+      "size": 1038,
       "sections": [
         {
           "id": "book/io/files",
@@ -747,7 +747,7 @@
       "slug": "book/concurrency",
       "title": "Tasks, channels, and actors",
       "summary": "This chapter runs work concurrently with tasks, connects tasks with channels, keeps state in actors, and handles cancellation.",
-      "size": 905,
+      "size": 854,
       "sections": [
         {
           "id": "book/concurrency/tasks",
@@ -798,7 +798,7 @@
       "slug": "book/code_as_data",
       "title": "Code as data",
       "summary": "This chapter treats code as values: quoting it, building it with templates, generating it with macros, receiving it with fexprs, and running it with eval.",
-      "size": 1178,
+      "size": 1114,
       "sections": [
         {
           "id": "book/code_as_data/quoting",
@@ -863,7 +863,7 @@
       "slug": "book/testing",
       "title": "Testing",
       "summary": "This chapter checks assumptions with assertions, writes test examples grouped with describe and it, shares setup through fixtures, and runs tests with gene test.",
-      "size": 875,
+      "size": 833,
       "sections": [
         {
           "id": "book/testing/assertions",
@@ -907,7 +907,7 @@
       "slug": "book/web",
       "title": "Gene on the web",
       "summary": "This chapter serves HTTP, calls HTTP services, builds HTML and CSS as data, and compiles Gene for the browser with the web profile.",
-      "size": 960,
+      "size": 909,
       "sections": [
         {
           "id": "book/web/an_http_server",
@@ -958,7 +958,7 @@
       "slug": "book/native",
       "title": "Native code, builds, and deployment",
       "summary": "This chapter builds and installs applications, calls C libraries, and runs code you do not trust.",
-      "size": 1002,
+      "size": 959,
       "sections": [
         {
           "id": "book/native/building_a_package",
@@ -1002,7 +1002,7 @@
       "slug": "book/tools",
       "title": "Tools",
       "summary": "This chapter covers the gene command, the tools for inspecting code, editor support, and logging.",
-      "size": 892,
+      "size": 1001,
       "sections": [
         {
           "id": "book/tools/the_gene_command",
@@ -1045,6 +1045,13 @@
           "title": "Logging",
           "summary": "$log writes structured log records. A logger has a name, and each record a level, a message, and an optional payload:",
           "size": 1116
+        },
+        {
+          "id": "book/tools/loop_coverage_counters",
+          "slug": "book/tools/loop_coverage_counters",
+          "title": "Loop coverage counters",
+          "summary": "nimble vmcoverage builds a diagnostic bin/gene-coverage: the ordinary release interpreter with opt-in loop counters compiled in. Counters are off until GENE_VM_COUNTERS names the groups to collect (loops, calls, scopes, or all). The report goes to standard error when the process exits, or to a tab-separated file when GENE_VM_COUNTERS_OUT names one. Programs produce the same output either way; the ordinary bin/gene build never contains the counters.",
+          "size": 1617
         }
       ]
     }
@@ -1058,7 +1065,7 @@
           "slug": "lib/gene",
           "title": "Built-in functions, types, and errors",
           "summary": "The root namespace: built-in functions, root types, and the errors every program shares.",
-          "size": 5653
+          "size": 4890
         }
       ]
     },
@@ -1070,35 +1077,35 @@
           "slug": "lib/gene/base64",
           "title": "base64",
           "summary": "Base64 encoding and decoding for text and bytes.",
-          "size": 242
+          "size": 228
         },
         {
           "id": "lib/gene/output_kind",
           "slug": "lib/gene/output_kind",
           "title": "output_kind",
           "summary": "Classifies displayed text as JSON, Gene source, Markdown, or plain text.",
-          "size": 2391
+          "size": 2287
         },
         {
           "id": "lib/gene/parse",
           "slug": "lib/gene/parse",
           "title": "parse",
           "summary": "Parsing helpers for integers and Gene source.",
-          "size": 582
+          "size": 544
         },
         {
           "id": "lib/gene/regex",
           "slug": "lib/gene/regex",
           "title": "regex",
           "summary": "Regular expressions: matching, finding, replacing, and splitting.",
-          "size": 408
+          "size": 373
         },
         {
           "id": "lib/gene/str",
           "slug": "lib/gene/str",
           "title": "str",
           "summary": "String operations: searching, comparing, splitting and joining, replacing, trimming, padding, case conversion, character and byte slices, radix formatting, and UTF-8 buffer conversion.",
-          "size": 2757
+          "size": 2597
         }
       ]
     },
@@ -1110,14 +1117,14 @@
           "slug": "lib/gene/binary",
           "title": "binary",
           "summary": "Byte buffers and endian-aware reading and writing of fixed-width values.",
-          "size": 1545
+          "size": 1374
         },
         {
           "id": "lib/gene/bit",
           "slug": "lib/gene/bit",
           "title": "bit",
           "summary": "Bitwise operations on integers: and, or, xor, shifts, and complement.",
-          "size": 380
+          "size": 338
         }
       ]
     },
@@ -1129,21 +1136,21 @@
           "slug": "lib/gene/csv",
           "title": "csv",
           "summary": "CSV rows and documents: encoding, parsing, and streaming readers.",
-          "size": 903
+          "size": 820
         },
         {
           "id": "lib/gene/json",
           "slug": "lib/gene/json",
           "title": "json",
           "summary": "JSON parsing and stringification.",
-          "size": 397
+          "size": 373
         },
         {
           "id": "lib/gene/serde",
           "slug": "lib/gene/serde",
           "title": "serde",
           "summary": "Serialize Gene values to data and read them back.",
-          "size": 719
+          "size": 660
         }
       ]
     },
@@ -1155,14 +1162,14 @@
           "slug": "lib/gene/math",
           "title": "math",
           "summary": "Numeric functions: trigonometry, roots, rounding, min/max, and clamping. Angles are in radians, arguments must be numbers, and a function that works on whole numbers (abs, ceil, floor, max, min, round, sign) keeps an Int for an Int.",
-          "size": 2993
+          "size": 2802
         },
         {
           "id": "lib/gene/order",
           "slug": "lib/gene/order",
           "title": "order",
           "summary": "Ordering: comparison and stable sorting.",
-          "size": 514
+          "size": 490
         }
       ]
     },
@@ -1174,21 +1181,21 @@
           "slug": "lib/gene/list",
           "title": "list",
           "summary": "Constructs mutable Lists.",
-          "size": 212
+          "size": 204
         },
         {
           "id": "lib/gene/node",
           "slug": "lib/gene/node",
           "title": "node",
           "summary": "Nodes: the shared representation of code and data.",
-          "size": 477
+          "size": 433
         },
         {
           "id": "lib/gene/stream",
           "slug": "lib/gene/stream",
           "title": "stream",
           "summary": "Lazy Streams: pulling, mapping, filtering, taking, and closing.",
-          "size": 607
+          "size": 550
         }
       ]
     },
@@ -1200,63 +1207,63 @@
           "slug": "lib/gene/curses",
           "title": "curses",
           "summary": "Terminal screens: opening a screen, drawing, reading events, and closing cleanly.",
-          "size": 728
+          "size": 657
         },
         {
           "id": "lib/gene/device",
           "slug": "lib/gene/device",
           "title": "device",
           "summary": "Device buffers for native and GPU work.",
-          "size": 180
+          "size": 173
         },
         {
           "id": "lib/gene/device/Buffer",
           "slug": "lib/gene/device/~buffer",
           "title": "device/Buffer",
           "summary": "A typed device buffer with a backend, element type, and length.",
-          "size": 353
+          "size": 332
         },
         {
           "id": "lib/gene/fs",
           "slug": "lib/gene/fs",
           "title": "fs",
           "summary": "Filesystem operations: reading, writing, directories, links, metadata, locking, and watching.",
-          "size": 2790
+          "size": 2572
         },
         {
           "id": "lib/gene/io",
           "slug": "lib/gene/io",
           "title": "io",
           "summary": "Reader and writer protocols and the helpers that copy, flush, and open streams.",
-          "size": 1295
+          "size": 1133
         },
         {
           "id": "lib/gene/io/testing",
           "slug": "lib/gene/io/testing",
           "title": "io/testing",
           "summary": "In-memory readers and writers for testing I/O code.",
-          "size": 557
+          "size": 508
         },
         {
           "id": "lib/gene/os",
           "slug": "lib/gene/os",
           "title": "os",
           "summary": "Operating-system access: environment, processes, signals, clocks, and standard input.",
-          "size": 1920
+          "size": 1712
         },
         {
           "id": "lib/gene/path",
           "slug": "lib/gene/path",
           "title": "path",
           "summary": "Path strings: joining, normalization, parents, extensions, and relative paths.",
-          "size": 760
+          "size": 707
         },
         {
           "id": "lib/gene/terminal",
           "slug": "lib/gene/terminal",
           "title": "terminal",
           "summary": "Interactive terminals: sessions, input, output, resizing, signals, and stopping.",
-          "size": 1076
+          "size": 956
         }
       ]
     },
@@ -1268,7 +1275,7 @@
           "slug": "lib/gene/temporal",
           "title": "temporal",
           "summary": "Date and time arithmetic, RFC 3339 parsing and formatting, and time-zone conversion.",
-          "size": 692
+          "size": 636
         }
       ]
     },
@@ -1280,49 +1287,49 @@
           "slug": "lib/gene/css",
           "title": "css",
           "summary": "CSS as data: rules, declarations, classes, keyframes, media queries, and scoped rendering.",
-          "size": 896
+          "size": 809
         },
         {
           "id": "lib/gene/html",
           "slug": "lib/gene/html",
           "title": "html",
           "summary": "HTML nodes, escaping, and rendering.",
-          "size": 338
+          "size": 316
         },
         {
           "id": "lib/gene/net",
           "slug": "lib/gene/net",
           "title": "net",
           "summary": "Low-level TCP helpers.",
-          "size": 226
+          "size": 212
         },
         {
           "id": "lib/gene/net/http",
           "slug": "lib/gene/net/http",
           "title": "net/http",
           "summary": "HTTP servers, requests, responses, routing, streaming, and WebSockets.",
-          "size": 1720
+          "size": 1533
         },
         {
           "id": "lib/gene/net/http_client",
           "slug": "lib/gene/net/http_client",
           "title": "net/http_client",
           "summary": "HTTP clients: one-shot requests, streaming, and reusable connections.",
-          "size": 704
+          "size": 659
         },
         {
           "id": "lib/gene/url",
           "slug": "lib/gene/url",
           "title": "url",
           "summary": "URL components and query-string encoding and decoding.",
-          "size": 428
+          "size": 392
         },
         {
           "id": "lib/gene/web",
           "slug": "lib/gene/web",
           "title": "web",
           "summary": "The web profile: assets, URLs, scripts, stylesheets, and published routes.",
-          "size": 612
+          "size": 549
         }
       ]
     },
@@ -1334,21 +1341,21 @@
           "slug": "lib/gene/actor",
           "title": "actor",
           "summary": "Actors: stateful processes that handle one message at a time and return a next-state step.",
-          "size": 563
+          "size": 540
         },
         {
           "id": "lib/gene/event",
           "slug": "lib/gene/event",
           "title": "event",
           "summary": "Typed event buses, subscriptions, and event sinks.",
-          "size": 1313
+          "size": 1181
         },
         {
           "id": "lib/gene/sync",
           "slug": "lib/gene/sync",
           "title": "sync",
           "summary": "Synchronization primitives such as a gate and tracked work.",
-          "size": 255
+          "size": 240
         }
       ]
     },
@@ -1360,42 +1367,42 @@
           "slug": "lib/gene/db",
           "title": "db",
           "summary": "The Db protocol that database clients implement, and DbError.",
-          "size": 255
+          "size": 239
         },
         {
           "id": "lib/gene/db/postgres",
           "slug": "lib/gene/db/postgres",
           "title": "db/postgres",
           "summary": "A PostgreSQL database client that implements the Db protocol.",
-          "size": 420
+          "size": 390
         },
         {
           "id": "lib/gene/db/sqlite",
           "slug": "lib/gene/db/sqlite",
           "title": "db/sqlite",
           "summary": "A SQLite database client that implements the Db protocol.",
-          "size": 711
+          "size": 666
         },
         {
           "id": "lib/gene/store",
           "slug": "lib/gene/store",
           "title": "store",
           "summary": "The Store protocol for key-value stores, and StoreError.",
-          "size": 430
+          "size": 393
         },
         {
           "id": "lib/gene/store/fs",
           "slug": "lib/gene/store/fs",
           "title": "store/fs",
           "summary": "A filesystem-backed key-value store.",
-          "size": 536
+          "size": 504
         },
         {
           "id": "lib/gene/store/sqlite",
           "slug": "lib/gene/store/sqlite",
           "title": "store/sqlite",
           "summary": "A SQLite-backed key-value store.",
-          "size": 374
+          "size": 344
         }
       ]
     },
@@ -1407,7 +1414,7 @@
           "slug": "lib/gene/crypto",
           "title": "crypto",
           "summary": "Cryptographic helpers: SHA-256, constant-time equality, and random hex.",
-          "size": 354
+          "size": 333
         }
       ]
     },
@@ -1419,35 +1426,35 @@
           "slug": "lib/gene/docs",
           "title": "docs",
           "summary": "Read the generated documentation corpus: the index, a page, a page's children, or full-text search. The corpus is build/docs/ in a checkout, or the copy installed beside the binary. These calls read files; they never load or run a documented module.",
-          "size": 960
+          "size": 928
         },
         {
           "id": "lib/gene/log",
           "slug": "lib/gene/log",
           "title": "log",
           "summary": "Structured logging: levels, loggers, child loggers, and configurable sinks.",
-          "size": 1117
+          "size": 996
         },
         {
           "id": "lib/gene/repl",
           "slug": "lib/gene/repl",
           "title": "repl",
           "summary": "REPL sessions: opening, evaluating, binding, formatting, and closing.",
-          "size": 689
+          "size": 612
         },
         {
           "id": "lib/gene/runtime",
           "slug": "lib/gene/runtime",
           "title": "runtime",
           "summary": "Runtime reflection and control: declarations, signatures, messages, modules, and sandboxing.",
-          "size": 1593
+          "size": 1477
         },
         {
           "id": "lib/gene/test",
           "slug": "lib/gene/test",
           "title": "test",
           "summary": "The test framework: assertions, groups, examples, hooks, and running suites.",
-          "size": 1396
+          "size": 1298
         }
       ]
     },
@@ -1459,42 +1466,42 @@
           "slug": "lib/gene/~c",
           "title": "C",
           "summary": "C types for FFI signatures (C/Int, C/UInt, C/Float, C/Double, C/CStr, C/Ptr, and the rest), and close and closed? for C pointers.",
-          "size": 390
+          "size": 376
         },
         {
           "id": "lib/gene/aot",
           "slug": "lib/gene/aot",
           "title": "aot",
           "summary": "Loads modules compiled ahead of time to native code.",
-          "size": 190
+          "size": 183
         },
         {
           "id": "lib/gene/ffi",
           "slug": "lib/gene/ffi",
           "title": "ffi",
           "summary": "Load shared libraries and bind their C functions as native callables.",
-          "size": 431
+          "size": 415
         },
         {
           "id": "lib/gene/ffi/Library",
           "slug": "lib/gene/ffi/~library",
           "title": "ffi/Library",
           "summary": "A loaded shared library and its bound functions.",
-          "size": 310
+          "size": 289
         },
         {
           "id": "lib/gene/native/ingress",
           "slug": "lib/gene/native/ingress",
           "title": "native/ingress",
           "summary": "Native ingress subscriptions and their status.",
-          "size": 292
+          "size": 277
         },
         {
           "id": "lib/gene/pkg",
           "slug": "lib/gene/pkg",
           "title": "pkg",
           "summary": "The package model: manifests, dependencies, materialized resources, and native products.",
-          "size": 767
+          "size": 695
         }
       ]
     }
@@ -1507,7 +1514,7 @@
       "parent": "",
       "title": "Code as data",
       "summary": "This chapter treats code as values: quoting it, building it with templates, generating it with macros, receiving it with fexprs, and running it with eval.",
-      "size": 1178,
+      "size": 1114,
       "namespaceId": null,
       "group": null
     },
@@ -1606,7 +1613,7 @@
       "parent": "",
       "title": "Collections and streams",
       "summary": "This chapter covers Lists, Maps, Sets, and nodes, the two families of operations that read them, and the pipelines and Streams that transform them.",
-      "size": 1773,
+      "size": 1667,
       "namespaceId": null,
       "group": null
     },
@@ -1760,7 +1767,7 @@
       "parent": "",
       "title": "Tasks, channels, and actors",
       "summary": "This chapter runs work concurrently with tasks, connects tasks with channels, keeps state in actors, and handles cancellation.",
-      "size": 905,
+      "size": 854,
       "namespaceId": null,
       "group": null
     },
@@ -1837,7 +1844,7 @@
       "parent": "",
       "title": "Control flow",
       "summary": "This chapter covers grouping, conditionals, pattern matching, and loops. Each of them is an expression with a value.",
-      "size": 844,
+      "size": 793,
       "namespaceId": null,
       "group": null
     },
@@ -1914,7 +1921,7 @@
       "parent": "",
       "title": "Errors",
       "summary": "This chapter raises and handles errors, separates recoverable errors from defects, declares which errors a function may raise, and chooses how strictly that is checked.",
-      "size": 1273,
+      "size": 1205,
       "namespaceId": null,
       "group": null
     },
@@ -2013,7 +2020,7 @@
       "parent": "",
       "title": "Functions",
       "summary": "This chapter defines functions, annotates them, passes optional, named, and rest arguments, and describes functions as values.",
-      "size": 1413,
+      "size": 1340,
       "namespaceId": null,
       "group": null
     },
@@ -2123,7 +2130,7 @@
       "parent": "",
       "title": "Getting started",
       "summary": "This chapter builds Gene, evaluates expressions, and runs programs from files.",
-      "size": 1104,
+      "size": 1048,
       "namespaceId": null,
       "group": null
     },
@@ -2211,7 +2218,7 @@
       "parent": "",
       "title": "Input and output",
       "summary": "This chapter reads and writes files, works with paths, JSON, and CSV, runs other programs, reads standard input, and stores data in SQLite.",
-      "size": 1104,
+      "size": 1038,
       "namespaceId": null,
       "group": null
     },
@@ -2310,7 +2317,7 @@
       "parent": "",
       "title": "Modules and packages",
       "summary": "This chapter splits a program into modules, imports names between them, and uses other packages as dependencies.",
-      "size": 974,
+      "size": 924,
       "namespaceId": null,
       "group": null
     },
@@ -2387,7 +2394,7 @@
       "parent": "",
       "title": "Names, bindings, and paths",
       "summary": "This chapter binds values to names, follows Gene's naming rules, reaches the standard library, and reads through data with paths.",
-      "size": 984,
+      "size": 925,
       "namespaceId": null,
       "group": null
     },
@@ -2475,7 +2482,7 @@
       "parent": "",
       "title": "Native code, builds, and deployment",
       "summary": "This chapter builds and installs applications, calls C libraries, and runs code you do not trust.",
-      "size": 1002,
+      "size": 959,
       "namespaceId": null,
       "group": null
     },
@@ -2541,7 +2548,7 @@
       "parent": "",
       "title": "Overview",
       "summary": "Gene is a general-purpose, gradually typed language whose code and data share one representation. This chapter tours the language in a few short programs and explains how these docs are organized.",
-      "size": 1949,
+      "size": 1884,
       "namespaceId": null,
       "group": null
     },
@@ -2640,7 +2647,7 @@
       "parent": "",
       "title": "Testing",
       "summary": "This chapter checks assumptions with assertions, writes test examples grouped with describe and it, shares setup through fixtures, and runs tests with gene test.",
-      "size": 875,
+      "size": 833,
       "namespaceId": null,
       "group": null
     },
@@ -2706,7 +2713,7 @@
       "parent": "",
       "title": "Tools",
       "summary": "This chapter covers the gene command, the tools for inspecting code, editor support, and logging.",
-      "size": 892,
+      "size": 1001,
       "namespaceId": null,
       "group": null
     },
@@ -2754,6 +2761,17 @@
       "namespaceId": null,
       "group": null
     },
+    "book/tools/loop_coverage_counters": {
+      "id": "book/tools/loop_coverage_counters",
+      "slug": "book/tools/loop_coverage_counters",
+      "kind": "section",
+      "parent": "book/tools",
+      "title": "Loop coverage counters",
+      "summary": "nimble vmcoverage builds a diagnostic bin/gene-coverage: the ordinary release interpreter with opt-in loop counters compiled in. Counters are off until GENE_VM_COUNTERS names the groups to collect (loops, calls, scopes, or all). The report goes to standard error when the process exits, or to a tab-separated file when GENE_VM_COUNTERS_OUT names one. Programs produce the same output either way; the ordinary bin/gene build never contains the counters.",
+      "size": 1617,
+      "namespaceId": null,
+      "group": null
+    },
     "book/tools/processing_standard_input": {
       "id": "book/tools/processing_standard_input",
       "slug": "book/tools/processing_standard_input",
@@ -2783,7 +2801,7 @@
       "parent": "",
       "title": "Types, messages, and protocols",
       "summary": "This chapter declares record types, gives them behavior with messages, shares behavior across types with protocols, and covers inheritance, enums, and the type expressions used in annotations.",
-      "size": 1219,
+      "size": 1151,
       "namespaceId": null,
       "group": null
     },
@@ -2882,7 +2900,7 @@
       "parent": "",
       "title": "Values and expressions",
       "summary": "This chapter covers Gene's basic values (numbers, text, symbols, booleans, and nil) and the expressions that combine them.",
-      "size": 1557,
+      "size": 1466,
       "namespaceId": null,
       "group": null
     },
@@ -3014,7 +3032,7 @@
       "parent": "",
       "title": "Gene on the web",
       "summary": "This chapter serves HTTP, calls HTTP services, builds HTML and CSS as data, and compiles Gene for the browser with the web profile.",
-      "size": 960,
+      "size": 909,
       "namespaceId": null,
       "group": null
     },
@@ -3091,7 +3109,7 @@
       "parent": "lib",
       "title": "Built-in functions, types, and errors",
       "summary": "The root namespace: built-in functions, root types, and the errors every program shares.",
-      "size": 5653,
+      "size": 4890,
       "namespaceId": "lib/gene",
       "group": "Built-in functions"
     },
@@ -3201,7 +3219,7 @@
       "parent": "lib/gene",
       "title": "Built-in functions, types, and errors — page 2",
       "summary": "The root namespace: built-in functions, root types, and the errors every program shares.",
-      "size": 5335,
+      "size": 4596,
       "namespaceId": "lib/gene",
       "group": "Built-in functions"
     },
@@ -3212,7 +3230,7 @@
       "parent": "lib/gene",
       "title": "Built-in functions, types, and errors — page 3",
       "summary": "The root namespace: built-in functions, root types, and the errors every program shares.",
-      "size": 2984,
+      "size": 2670,
       "namespaceId": "lib/gene",
       "group": "Built-in functions"
     },
@@ -3223,7 +3241,7 @@
       "parent": "lib/gene",
       "title": "$Actor",
       "summary": "",
-      "size": 247,
+      "size": 212,
       "namespaceId": "lib/gene",
       "group": "Built-in functions"
     },
@@ -3289,7 +3307,7 @@
       "parent": "lib/gene",
       "title": "$ActorClosed",
       "summary": "",
-      "size": 150,
+      "size": 142,
       "namespaceId": "lib/gene",
       "group": "Built-in functions"
     },
@@ -3311,7 +3329,7 @@
       "parent": "lib/gene",
       "title": "$ActorError",
       "summary": "",
-      "size": 146,
+      "size": 138,
       "namespaceId": "lib/gene",
       "group": "Built-in functions"
     },
@@ -3344,7 +3362,7 @@
       "parent": "lib/gene",
       "title": "$AdHocError",
       "summary": "The Error that (fail \"text\") raises; (fail \"text\") is short for (fail (AdHocError ^_msg \"text\")).",
-      "size": 428,
+      "size": 420,
       "namespaceId": "lib/gene",
       "group": "Built-in functions"
     },
@@ -3366,7 +3384,7 @@
       "parent": "lib/gene",
       "title": "$AssertionFault",
       "summary": "The Fault a failed $assert or $test assertion raises.",
-      "size": 378,
+      "size": 370,
       "namespaceId": "lib/gene",
       "group": "Built-in functions"
     },
@@ -3388,7 +3406,7 @@
       "parent": "lib/gene",
       "title": "$AtomicCell",
       "summary": "",
-      "size": 266,
+      "size": 238,
       "namespaceId": "lib/gene",
       "group": "Built-in functions"
     },
@@ -3454,7 +3472,7 @@
       "parent": "lib/gene",
       "title": "$Buffer",
       "summary": "",
-      "size": 384,
+      "size": 328,
       "namespaceId": "lib/gene",
       "group": "Built-in functions"
     },
@@ -3553,7 +3571,7 @@
       "parent": "lib/gene",
       "title": "C",
       "summary": "C types for FFI signatures (C/Int, C/UInt, C/Float, C/Double, C/CStr, C/Ptr, and the rest), and close and closed? for C pointers.",
-      "size": 390,
+      "size": 376,
       "namespaceId": "lib/gene/C",
       "group": "Packages and native code"
     },
@@ -3597,7 +3615,7 @@
       "parent": "lib/gene",
       "title": "$CallKindFault",
       "summary": "",
-      "size": 158,
+      "size": 150,
       "namespaceId": "lib/gene",
       "group": "Built-in functions"
     },
@@ -3619,7 +3637,7 @@
       "parent": "lib/gene",
       "title": "$Callable",
       "summary": "",
-      "size": 94,
+      "size": 87,
       "namespaceId": "lib/gene",
       "group": "Built-in functions"
     },
@@ -3652,7 +3670,7 @@
       "parent": "lib/gene",
       "title": "$CallerEnv",
       "summary": "",
-      "size": 103,
+      "size": 96,
       "namespaceId": "lib/gene",
       "group": "Built-in functions"
     },
@@ -3674,7 +3692,7 @@
       "parent": "lib/gene",
       "title": "$Cell",
       "summary": "",
-      "size": 180,
+      "size": 152,
       "namespaceId": "lib/gene",
       "group": "Built-in functions"
     },
@@ -3729,7 +3747,7 @@
       "parent": "lib/gene",
       "title": "$Channel",
       "summary": "",
-      "size": 269,
+      "size": 234,
       "namespaceId": "lib/gene",
       "group": "Built-in functions"
     },
@@ -3795,7 +3813,7 @@
       "parent": "lib/gene",
       "title": "$ChannelClosed",
       "summary": "",
-      "size": 158,
+      "size": 150,
       "namespaceId": "lib/gene",
       "group": "Built-in functions"
     },
@@ -3828,7 +3846,7 @@
       "parent": "lib/gene",
       "title": "$CircularRefResolution",
       "summary": "",
-      "size": 190,
+      "size": 182,
       "namespaceId": "lib/gene",
       "group": "Built-in functions"
     },
@@ -3850,7 +3868,7 @@
       "parent": "lib/gene",
       "title": "$CompileError",
       "summary": "",
-      "size": 154,
+      "size": 146,
       "namespaceId": "lib/gene",
       "group": "Built-in functions"
     },
@@ -3872,7 +3890,7 @@
       "parent": "lib/gene",
       "title": "$ContractViolation",
       "summary": "The Fault raised when a function raises an error its ^errors row does not cover; the original error is its cause.",
-      "size": 468,
+      "size": 460,
       "namespaceId": "lib/gene",
       "group": "Built-in functions"
     },
@@ -3894,7 +3912,7 @@
       "parent": "lib/gene",
       "title": "$CsvError",
       "summary": "",
-      "size": 138,
+      "size": 130,
       "namespaceId": "lib/gene",
       "group": "Built-in functions"
     },
@@ -3916,7 +3934,7 @@
       "parent": "lib/gene",
       "title": "$CsvReader",
       "summary": "",
-      "size": 95,
+      "size": 88,
       "namespaceId": "lib/gene",
       "group": "Built-in functions"
     },
@@ -3938,7 +3956,7 @@
       "parent": "lib/gene",
       "title": "$CursesError",
       "summary": "",
-      "size": 150,
+      "size": 142,
       "namespaceId": "lib/gene",
       "group": "Built-in functions"
     },
@@ -3971,7 +3989,7 @@
       "parent": "lib/gene",
       "title": "$Date",
       "summary": "",
-      "size": 145,
+      "size": 124,
       "namespaceId": "lib/gene",
       "group": "Built-in functions"
     },
@@ -4015,7 +4033,7 @@
       "parent": "lib/gene",
       "title": "$DateTime",
       "summary": "",
-      "size": 469,
+      "size": 406,
       "namespaceId": "lib/gene",
       "group": "Built-in functions"
     },
@@ -4125,7 +4143,7 @@
       "parent": "lib/gene",
       "title": "$DbError",
       "summary": "",
-      "size": 134,
+      "size": 126,
       "namespaceId": "lib/gene",
       "group": "Built-in functions"
     },
@@ -4147,7 +4165,7 @@
       "parent": "lib/gene",
       "title": "$DecodeError",
       "summary": "",
-      "size": 150,
+      "size": 142,
       "namespaceId": "lib/gene",
       "group": "Built-in functions"
     },
@@ -4169,7 +4187,7 @@
       "parent": "lib/gene",
       "title": "$Duration",
       "summary": "",
-      "size": 215,
+      "size": 194,
       "namespaceId": "lib/gene",
       "group": "Built-in functions"
     },
@@ -4213,7 +4231,7 @@
       "parent": "lib/gene",
       "title": "$EndOfStream",
       "summary": "",
-      "size": 150,
+      "size": 142,
       "namespaceId": "lib/gene",
       "group": "Built-in functions"
     },
@@ -4235,7 +4253,7 @@
       "parent": "lib/gene",
       "title": "$Env",
       "summary": "",
-      "size": 75,
+      "size": 68,
       "namespaceId": "lib/gene",
       "group": "Built-in functions"
     },
@@ -4257,7 +4275,7 @@
       "parent": "lib/gene",
       "title": "$Error",
       "summary": "The parent of failures a correct program can meet, such as a missing file or bad input; catch Error handles them but not a Fault.",
-      "size": 578,
+      "size": 570,
       "namespaceId": "lib/gene",
       "group": "Built-in functions"
     },
@@ -4279,7 +4297,7 @@
       "parent": "lib/gene",
       "title": "$EventBusClosedError",
       "summary": "",
-      "size": 182,
+      "size": 174,
       "namespaceId": "lib/gene",
       "group": "Built-in functions"
     },
@@ -4301,7 +4319,7 @@
       "parent": "lib/gene",
       "title": "$EventFrozenError",
       "summary": "",
-      "size": 170,
+      "size": 162,
       "namespaceId": "lib/gene",
       "group": "Built-in functions"
     },
@@ -4323,7 +4341,7 @@
       "parent": "lib/gene",
       "title": "$EventPublishError",
       "summary": "",
-      "size": 174,
+      "size": 166,
       "namespaceId": "lib/gene",
       "group": "Built-in functions"
     },
@@ -4345,7 +4363,7 @@
       "parent": "lib/gene",
       "title": "$EventRecursionError",
       "summary": "",
-      "size": 182,
+      "size": 174,
       "namespaceId": "lib/gene",
       "group": "Built-in functions"
     },
@@ -4367,7 +4385,7 @@
       "parent": "lib/gene",
       "title": "$EventSink",
       "summary": "",
-      "size": 96,
+      "size": 89,
       "namespaceId": "lib/gene",
       "group": "Built-in functions"
     },
@@ -4389,7 +4407,7 @@
       "parent": "lib/gene",
       "title": "$EventTypeError",
       "summary": "",
-      "size": 162,
+      "size": 154,
       "namespaceId": "lib/gene",
       "group": "Built-in functions"
     },
@@ -4433,7 +4451,7 @@
       "parent": "lib/gene",
       "title": "$Fault",
       "summary": "The parent of defects, such as TypeFault, MessageFault, AssertionFault, and Panic; catch Error does not catch them.",
-      "size": 527,
+      "size": 519,
       "namespaceId": "lib/gene",
       "group": "Built-in functions"
     },
@@ -4477,7 +4495,7 @@
       "parent": "lib/gene",
       "title": "$FsError",
       "summary": "",
-      "size": 134,
+      "size": 126,
       "namespaceId": "lib/gene",
       "group": "Built-in functions"
     },
@@ -4499,7 +4517,7 @@
       "parent": "lib/gene",
       "title": "$FsFileLock",
       "summary": "",
-      "size": 101,
+      "size": 94,
       "namespaceId": "lib/gene",
       "group": "Built-in functions"
     },
@@ -4521,7 +4539,7 @@
       "parent": "lib/gene",
       "title": "$FsLimitError",
       "summary": "",
-      "size": 154,
+      "size": 146,
       "namespaceId": "lib/gene",
       "group": "Built-in functions"
     },
@@ -4554,7 +4572,7 @@
       "parent": "lib/gene",
       "title": "$FsWatcher",
       "summary": "",
-      "size": 142,
+      "size": 128,
       "namespaceId": "lib/gene",
       "group": "Built-in functions"
     },
@@ -4587,7 +4605,7 @@
       "parent": "lib/gene",
       "title": "$HttpClientError",
       "summary": "",
-      "size": 166,
+      "size": 158,
       "namespaceId": "lib/gene",
       "group": "Built-in functions"
     },
@@ -4609,7 +4627,7 @@
       "parent": "lib/gene",
       "title": "$HttpError",
       "summary": "",
-      "size": 142,
+      "size": 134,
       "namespaceId": "lib/gene",
       "group": "Built-in functions"
     },
@@ -4675,7 +4693,7 @@
       "parent": "lib/gene",
       "title": "$IndexRead",
       "summary": "",
-      "size": 138,
+      "size": 124,
       "namespaceId": "lib/gene",
       "group": "Built-in functions"
     },
@@ -4708,7 +4726,7 @@
       "parent": "lib/gene",
       "title": "$IndexWrite",
       "summary": "",
-      "size": 104,
+      "size": 97,
       "namespaceId": "lib/gene",
       "group": "Built-in functions"
     },
@@ -4741,7 +4759,7 @@
       "parent": "lib/gene",
       "title": "$InvalidRefDefinition",
       "summary": "",
-      "size": 186,
+      "size": 178,
       "namespaceId": "lib/gene",
       "group": "Built-in functions"
     },
@@ -4763,7 +4781,7 @@
       "parent": "lib/gene",
       "title": "$IoBackpressure",
       "summary": "",
-      "size": 162,
+      "size": 154,
       "namespaceId": "lib/gene",
       "group": "Built-in functions"
     },
@@ -4785,7 +4803,7 @@
       "parent": "lib/gene",
       "title": "$IoBusy",
       "summary": "",
-      "size": 130,
+      "size": 122,
       "namespaceId": "lib/gene",
       "group": "Built-in functions"
     },
@@ -4807,7 +4825,7 @@
       "parent": "lib/gene",
       "title": "$IoClosed",
       "summary": "",
-      "size": 138,
+      "size": 130,
       "namespaceId": "lib/gene",
       "group": "Built-in functions"
     },
@@ -4829,7 +4847,7 @@
       "parent": "lib/gene",
       "title": "$IoError",
       "summary": "",
-      "size": 134,
+      "size": 126,
       "namespaceId": "lib/gene",
       "group": "Built-in functions"
     },
@@ -4895,7 +4913,7 @@
       "parent": "lib/gene",
       "title": "$IoTcpListener",
       "summary": "",
-      "size": 180,
+      "size": 166,
       "namespaceId": "lib/gene",
       "group": "Built-in functions"
     },
@@ -4950,7 +4968,7 @@
       "parent": "lib/gene",
       "title": "$JsonError",
       "summary": "",
-      "size": 142,
+      "size": 134,
       "namespaceId": "lib/gene",
       "group": "Built-in functions"
     },
@@ -4972,7 +4990,7 @@
       "parent": "lib/gene",
       "title": "$LexError",
       "summary": "",
-      "size": 138,
+      "size": 130,
       "namespaceId": "lib/gene",
       "group": "Built-in functions"
     },
@@ -4994,7 +5012,7 @@
       "parent": "lib/gene",
       "title": "$LimitExceeded",
       "summary": "",
-      "size": 158,
+      "size": 150,
       "namespaceId": "lib/gene",
       "group": "Built-in functions"
     },
@@ -5016,7 +5034,7 @@
       "parent": "lib/gene",
       "title": "$List",
       "summary": "An ordered, indexed collection; […] makes a mutable List and #[…] an immutable one.",
-      "size": 2286,
+      "size": 2142,
       "namespaceId": "lib/gene",
       "group": "Built-in functions"
     },
@@ -5236,7 +5254,7 @@
       "parent": "lib/gene",
       "title": "$Map",
       "summary": "A collection of entries from keys to values; {…} makes a mutable Map and #{…} an immutable one.",
-      "size": 2335,
+      "size": 2186,
       "namespaceId": "lib/gene",
       "group": "Built-in functions"
     },
@@ -5467,7 +5485,7 @@
       "parent": "lib/gene",
       "title": "$MatchFault",
       "summary": "",
-      "size": 146,
+      "size": 138,
       "namespaceId": "lib/gene",
       "group": "Built-in functions"
     },
@@ -5489,7 +5507,7 @@
       "parent": "lib/gene",
       "title": "$MaterializedResource",
       "summary": "",
-      "size": 208,
+      "size": 194,
       "namespaceId": "lib/gene",
       "group": "Built-in functions"
     },
@@ -5522,7 +5540,7 @@
       "parent": "lib/gene",
       "title": "$MessageFault",
       "summary": "",
-      "size": 154,
+      "size": 146,
       "namespaceId": "lib/gene",
       "group": "Built-in functions"
     },
@@ -5544,7 +5562,7 @@
       "parent": "lib/gene",
       "title": "$Module",
       "summary": "",
-      "size": 275,
+      "size": 240,
       "namespaceId": "lib/gene",
       "group": "Built-in functions"
     },
@@ -5610,7 +5628,7 @@
       "parent": "lib/gene",
       "title": "$Namespace",
       "summary": "",
-      "size": 213,
+      "size": 192,
       "namespaceId": "lib/gene",
       "group": "Built-in functions"
     },
@@ -5654,7 +5672,7 @@
       "parent": "lib/gene",
       "title": "$NativeIngressSubscription",
       "summary": "",
-      "size": 163,
+      "size": 156,
       "namespaceId": "lib/gene",
       "group": "Built-in functions"
     },
@@ -5676,7 +5694,7 @@
       "parent": "lib/gene",
       "title": "$NativeLibraryError",
       "summary": "",
-      "size": 178,
+      "size": 170,
       "namespaceId": "lib/gene",
       "group": "Built-in functions"
     },
@@ -5698,7 +5716,7 @@
       "parent": "lib/gene",
       "title": "$NativeModule",
       "summary": "",
-      "size": 166,
+      "size": 152,
       "namespaceId": "lib/gene",
       "group": "Built-in functions"
     },
@@ -5742,7 +5760,7 @@
       "parent": "lib/gene",
       "title": "$Node",
       "summary": "A head with named properties and positional body items, the shape code and data share; a quoted form is a Node.",
-      "size": 2560,
+      "size": 2390,
       "namespaceId": "lib/gene",
       "group": "Built-in functions"
     },
@@ -5995,7 +6013,7 @@
       "parent": "lib/gene",
       "title": "$OrderFault",
       "summary": "",
-      "size": 146,
+      "size": 138,
       "namespaceId": "lib/gene",
       "group": "Built-in functions"
     },
@@ -6017,7 +6035,7 @@
       "parent": "lib/gene",
       "title": "$OsError",
       "summary": "",
-      "size": 134,
+      "size": 126,
       "namespaceId": "lib/gene",
       "group": "Built-in functions"
     },
@@ -6050,7 +6068,7 @@
       "parent": "lib/gene",
       "title": "$OwnedHttpClient",
       "summary": "",
-      "size": 186,
+      "size": 172,
       "namespaceId": "lib/gene",
       "group": "Built-in functions"
     },
@@ -6083,7 +6101,7 @@
       "parent": "lib/gene",
       "title": "$PackageResourceError",
       "summary": "",
-      "size": 186,
+      "size": 178,
       "namespaceId": "lib/gene",
       "group": "Built-in functions"
     },
@@ -6105,7 +6123,7 @@
       "parent": "lib/gene",
       "title": "$Panic",
       "summary": "The Fault that panic raises, carrying its value.",
-      "size": 375,
+      "size": 367,
       "namespaceId": "lib/gene",
       "group": "Built-in functions"
     },
@@ -6127,7 +6145,7 @@
       "parent": "lib/gene",
       "title": "$ParseError",
       "summary": "",
-      "size": 146,
+      "size": 138,
       "namespaceId": "lib/gene",
       "group": "Built-in functions"
     },
@@ -6149,7 +6167,7 @@
       "parent": "lib/gene",
       "title": "$Path",
       "summary": "",
-      "size": 271,
+      "size": 243,
       "namespaceId": "lib/gene",
       "group": "Built-in functions"
     },
@@ -6204,7 +6222,7 @@
       "parent": "lib/gene",
       "title": "$PathError",
       "summary": "",
-      "size": 142,
+      "size": 134,
       "namespaceId": "lib/gene",
       "group": "Built-in functions"
     },
@@ -6226,7 +6244,7 @@
       "parent": "lib/gene",
       "title": "$PathMissing",
       "summary": "",
-      "size": 150,
+      "size": 142,
       "namespaceId": "lib/gene",
       "group": "Built-in functions"
     },
@@ -6259,7 +6277,7 @@
       "parent": "lib/gene",
       "title": "$Range",
       "summary": "",
-      "size": 241,
+      "size": 206,
       "namespaceId": "lib/gene",
       "group": "Built-in functions"
     },
@@ -6325,7 +6343,7 @@
       "parent": "lib/gene",
       "title": "$RefAlreadyResolved",
       "summary": "",
-      "size": 178,
+      "size": 170,
       "namespaceId": "lib/gene",
       "group": "Built-in functions"
     },
@@ -6347,7 +6365,7 @@
       "parent": "lib/gene",
       "title": "$RefFault",
       "summary": "",
-      "size": 138,
+      "size": 130,
       "namespaceId": "lib/gene",
       "group": "Built-in functions"
     },
@@ -6369,7 +6387,7 @@
       "parent": "lib/gene",
       "title": "$RefNotResolved",
       "summary": "",
-      "size": 162,
+      "size": 154,
       "namespaceId": "lib/gene",
       "group": "Built-in functions"
     },
@@ -6413,7 +6431,7 @@
       "parent": "lib/gene",
       "title": "$ReplyAlreadySent",
       "summary": "",
-      "size": 170,
+      "size": 162,
       "namespaceId": "lib/gene",
       "group": "Built-in functions"
     },
@@ -6435,7 +6453,7 @@
       "parent": "lib/gene",
       "title": "$ReplyTo",
       "summary": "",
-      "size": 87,
+      "size": 80,
       "namespaceId": "lib/gene",
       "group": "Built-in functions"
     },
@@ -6457,7 +6475,7 @@
       "parent": "lib/gene",
       "title": "$RuntimeFault",
       "summary": "",
-      "size": 154,
+      "size": 146,
       "namespaceId": "lib/gene",
       "group": "Built-in functions"
     },
@@ -6479,7 +6497,7 @@
       "parent": "lib/gene",
       "title": "$RuntimeLaneFault",
       "summary": "",
-      "size": 170,
+      "size": 162,
       "namespaceId": "lib/gene",
       "group": "Built-in functions"
     },
@@ -6501,7 +6519,7 @@
       "parent": "lib/gene",
       "title": "$SandboxGeneration",
       "summary": "",
-      "size": 261,
+      "size": 240,
       "namespaceId": "lib/gene",
       "group": "Built-in functions"
     },
@@ -6545,7 +6563,7 @@
       "parent": "lib/gene",
       "title": "$SandboxTransaction",
       "summary": "",
-      "size": 273,
+      "size": 252,
       "namespaceId": "lib/gene",
       "group": "Built-in functions"
     },
@@ -6600,7 +6618,7 @@
       "parent": "lib/gene",
       "title": "$SerdeError",
       "summary": "",
-      "size": 146,
+      "size": 138,
       "namespaceId": "lib/gene",
       "group": "Built-in functions"
     },
@@ -6677,7 +6695,7 @@
       "parent": "lib/gene",
       "title": "$StoreError",
       "summary": "",
-      "size": 146,
+      "size": 138,
       "namespaceId": "lib/gene",
       "group": "Built-in functions"
     },
@@ -6699,7 +6717,7 @@
       "parent": "lib/gene",
       "title": "$Str",
       "summary": "UTF-8 text; $str holds its operations.",
-      "size": 2632,
+      "size": 2496,
       "namespaceId": "lib/gene",
       "group": "Built-in functions"
     },
@@ -6897,7 +6915,7 @@
       "parent": "lib/gene",
       "title": "$StrBuilder",
       "summary": "",
-      "size": 311,
+      "size": 276,
       "namespaceId": "lib/gene",
       "group": "Built-in functions"
     },
@@ -6963,7 +6981,7 @@
       "parent": "lib/gene",
       "title": "$Stream",
       "summary": "A lazy sequence: .next pulls the next item, and .close releases its producer.",
-      "size": 1586,
+      "size": 1486,
       "namespaceId": "lib/gene",
       "group": "Built-in functions"
     },
@@ -7117,7 +7135,7 @@
       "parent": "lib/gene",
       "title": "$SubscriptionError",
       "summary": "",
-      "size": 174,
+      "size": 166,
       "namespaceId": "lib/gene",
       "group": "Built-in functions"
     },
@@ -7161,7 +7179,7 @@
       "parent": "lib/gene",
       "title": "$Task",
       "summary": "",
-      "size": 190,
+      "size": 162,
       "namespaceId": "lib/gene",
       "group": "Built-in functions"
     },
@@ -7227,7 +7245,7 @@
       "parent": "lib/gene",
       "title": "$TerminalError",
       "summary": "",
-      "size": 158,
+      "size": 150,
       "namespaceId": "lib/gene",
       "group": "Built-in functions"
     },
@@ -7271,7 +7289,7 @@
       "parent": "lib/gene",
       "title": "$Throwable",
       "summary": "The parent of every raised value, with its two branches Error and Fault; .message reads its message.",
-      "size": 398,
+      "size": 391,
       "namespaceId": "lib/gene",
       "group": "Built-in functions"
     },
@@ -7293,7 +7311,7 @@
       "parent": "lib/gene",
       "title": "$Time",
       "summary": "",
-      "size": 284,
+      "size": 242,
       "namespaceId": "lib/gene",
       "group": "Built-in functions"
     },
@@ -7370,7 +7388,7 @@
       "parent": "lib/gene",
       "title": "$TimeError",
       "summary": "",
-      "size": 142,
+      "size": 134,
       "namespaceId": "lib/gene",
       "group": "Built-in functions"
     },
@@ -7392,7 +7410,7 @@
       "parent": "lib/gene",
       "title": "$Timezone",
       "summary": "",
-      "size": 138,
+      "size": 124,
       "namespaceId": "lib/gene",
       "group": "Built-in functions"
     },
@@ -7425,7 +7443,7 @@
       "parent": "lib/gene",
       "title": "$ToStr",
       "summary": "",
-      "size": 84,
+      "size": 77,
       "namespaceId": "lib/gene",
       "group": "Built-in functions"
     },
@@ -7480,7 +7498,7 @@
       "parent": "lib/gene",
       "title": "$TypeFault",
       "summary": "",
-      "size": 142,
+      "size": 134,
       "namespaceId": "lib/gene",
       "group": "Built-in functions"
     },
@@ -7546,7 +7564,7 @@
       "parent": "lib/gene",
       "title": "$UnknownRef",
       "summary": "",
-      "size": 146,
+      "size": 138,
       "namespaceId": "lib/gene",
       "group": "Built-in functions"
     },
@@ -7568,7 +7586,7 @@
       "parent": "lib/gene",
       "title": "$UrlError",
       "summary": "",
-      "size": 138,
+      "size": 130,
       "namespaceId": "lib/gene",
       "group": "Built-in functions"
     },
@@ -7590,7 +7608,7 @@
       "parent": "lib/gene",
       "title": "$ValueEq",
       "summary": "",
-      "size": 90,
+      "size": 83,
       "namespaceId": "lib/gene",
       "group": "Built-in functions"
     },
@@ -7612,7 +7630,7 @@
       "parent": "lib/gene",
       "title": "$ValueHash",
       "summary": "",
-      "size": 96,
+      "size": 89,
       "namespaceId": "lib/gene",
       "group": "Built-in functions"
     },
@@ -7634,7 +7652,7 @@
       "parent": "lib/gene",
       "title": "$ValueNotHashable",
       "summary": "",
-      "size": 170,
+      "size": 162,
       "namespaceId": "lib/gene",
       "group": "Built-in functions"
     },
@@ -7656,7 +7674,7 @@
       "parent": "lib/gene",
       "title": "$ValueOperationReentry",
       "summary": "",
-      "size": 190,
+      "size": 182,
       "namespaceId": "lib/gene",
       "group": "Built-in functions"
     },
@@ -7678,7 +7696,7 @@
       "parent": "lib/gene",
       "title": "$ValueOrder",
       "summary": "",
-      "size": 106,
+      "size": 99,
       "namespaceId": "lib/gene",
       "group": "Built-in functions"
     },
@@ -7700,7 +7718,7 @@
       "parent": "lib/gene",
       "title": "$ValueProtocolPending",
       "summary": "",
-      "size": 186,
+      "size": 178,
       "namespaceId": "lib/gene",
       "group": "Built-in functions"
     },
@@ -7722,7 +7740,7 @@
       "parent": "lib/gene",
       "title": "$WatcherClosed",
       "summary": "",
-      "size": 158,
+      "size": 150,
       "namespaceId": "lib/gene",
       "group": "Built-in functions"
     },
@@ -7755,7 +7773,7 @@
       "parent": "lib/gene",
       "title": "actor",
       "summary": "Actors: stateful processes that handle one message at a time and return a next-state step.",
-      "size": 563,
+      "size": 540,
       "namespaceId": "lib/gene/actor",
       "group": "Concurrency and events"
     },
@@ -7799,7 +7817,7 @@
       "parent": "lib/gene",
       "title": "aot",
       "summary": "Loads modules compiled ahead of time to native code.",
-      "size": 190,
+      "size": 183,
       "namespaceId": "lib/gene/aot",
       "group": "Packages and native code"
     },
@@ -7854,7 +7872,7 @@
       "parent": "lib/gene",
       "title": "base64",
       "summary": "Base64 encoding and decoding for text and bytes.",
-      "size": 242,
+      "size": 228,
       "namespaceId": "lib/gene/base64",
       "group": "Text and parsing"
     },
@@ -7887,7 +7905,7 @@
       "parent": "lib/gene",
       "title": "binary",
       "summary": "Byte buffers and endian-aware reading and writing of fixed-width values.",
-      "size": 1545,
+      "size": 1374,
       "namespaceId": "lib/gene/binary",
       "group": "Binary data"
     },
@@ -8162,7 +8180,7 @@
       "parent": "lib/gene",
       "title": "bit",
       "summary": "Bitwise operations on integers: and, or, xor, shifts, and complement.",
-      "size": 380,
+      "size": 338,
       "namespaceId": "lib/gene/bit",
       "group": "Binary data"
     },
@@ -8327,7 +8345,7 @@
       "parent": "lib/gene",
       "title": "crypto",
       "summary": "Cryptographic helpers: SHA-256, constant-time equality, and random hex.",
-      "size": 354,
+      "size": 333,
       "namespaceId": "lib/gene/crypto",
       "group": "Security"
     },
@@ -8371,7 +8389,7 @@
       "parent": "lib/gene",
       "title": "css",
       "summary": "CSS as data: rules, declarations, classes, keyframes, media queries, and scoped rendering.",
-      "size": 896,
+      "size": 809,
       "namespaceId": "lib/gene/css",
       "group": "Networking and the web"
     },
@@ -8514,7 +8532,7 @@
       "parent": "lib/gene",
       "title": "csv",
       "summary": "CSV rows and documents: encoding, parsing, and streaming readers.",
-      "size": 903,
+      "size": 820,
       "namespaceId": "lib/gene/csv",
       "group": "Data formats"
     },
@@ -8525,7 +8543,7 @@
       "parent": "lib/gene/csv",
       "title": "$csv/AsyncReader",
       "summary": "",
-      "size": 154,
+      "size": 146,
       "namespaceId": "lib/gene/csv",
       "group": "Data formats"
     },
@@ -8547,7 +8565,7 @@
       "parent": "lib/gene/csv",
       "title": "$csv/CsvError",
       "summary": "",
-      "size": 150,
+      "size": 142,
       "namespaceId": "lib/gene/csv",
       "group": "Data formats"
     },
@@ -8569,7 +8587,7 @@
       "parent": "lib/gene/csv",
       "title": "$csv/CsvReader",
       "summary": "",
-      "size": 139,
+      "size": 131,
       "namespaceId": "lib/gene/csv",
       "group": "Data formats"
     },
@@ -8591,7 +8609,7 @@
       "parent": "lib/gene/csv",
       "title": "$csv/IoResource",
       "summary": "",
-      "size": 343,
+      "size": 327,
       "namespaceId": "lib/gene/csv",
       "group": "Data formats"
     },
@@ -8701,7 +8719,7 @@
       "parent": "lib/gene",
       "title": "curses",
       "summary": "Terminal screens: opening a screen, drawing, reading events, and closing cleanly.",
-      "size": 728,
+      "size": 657,
       "namespaceId": "lib/gene/curses",
       "group": "Files and the OS"
     },
@@ -8712,7 +8730,7 @@
       "parent": "lib/gene/curses",
       "title": "$curses/CursesError",
       "summary": "",
-      "size": 171,
+      "size": 163,
       "namespaceId": "lib/gene/curses",
       "group": "Files and the OS"
     },
@@ -8855,7 +8873,7 @@
       "parent": "lib/gene",
       "title": "db",
       "summary": "The Db protocol that database clients implement, and DbError.",
-      "size": 255,
+      "size": 239,
       "namespaceId": "lib/gene/db",
       "group": "Storage"
     },
@@ -8866,7 +8884,7 @@
       "parent": "lib/gene/db",
       "title": "$db/Db",
       "summary": "",
-      "size": 327,
+      "size": 278,
       "namespaceId": "lib/gene/db",
       "group": "Storage"
     },
@@ -8954,7 +8972,7 @@
       "parent": "lib/gene/db",
       "title": "$db/DbError",
       "summary": "",
-      "size": 143,
+      "size": 135,
       "namespaceId": "lib/gene/db",
       "group": "Storage"
     },
@@ -8976,7 +8994,7 @@
       "parent": "lib/gene/db",
       "title": "db/postgres",
       "summary": "A PostgreSQL database client that implements the Db protocol.",
-      "size": 420,
+      "size": 390,
       "namespaceId": "lib/gene/db/postgres",
       "group": "Storage"
     },
@@ -8987,7 +9005,7 @@
       "parent": "lib/gene/db/postgres",
       "title": "$db/postgres/Db",
       "summary": "",
-      "size": 631,
+      "size": 575,
       "namespaceId": "lib/gene/db/postgres",
       "group": "Storage"
     },
@@ -9075,7 +9093,7 @@
       "parent": "lib/gene/db/postgres",
       "title": "$db/postgres/DbError",
       "summary": "",
-      "size": 170,
+      "size": 162,
       "namespaceId": "lib/gene/db/postgres",
       "group": "Storage"
     },
@@ -9119,7 +9137,7 @@
       "parent": "lib/gene/db",
       "title": "db/sqlite",
       "summary": "A SQLite database client that implements the Db protocol.",
-      "size": 711,
+      "size": 666,
       "namespaceId": "lib/gene/db/sqlite",
       "group": "Storage"
     },
@@ -9130,7 +9148,7 @@
       "parent": "lib/gene/db/sqlite",
       "title": "$db/sqlite/Db",
       "summary": "The database protocol: exec runs SQL text, execute runs one statement with parameters, query returns rows as property maps, query_one returns one row or nil, and transaction, close, and closed? manage the connection.",
-      "size": 979,
+      "size": 924,
       "namespaceId": "lib/gene/db/sqlite",
       "group": "Storage"
     },
@@ -9218,7 +9236,7 @@
       "parent": "lib/gene/db/sqlite",
       "title": "$db/sqlite/DbError",
       "summary": "",
-      "size": 164,
+      "size": 156,
       "namespaceId": "lib/gene/db/sqlite",
       "group": "Storage"
     },
@@ -9295,7 +9313,7 @@
       "parent": "lib/gene",
       "title": "device",
       "summary": "Device buffers for native and GPU work.",
-      "size": 180,
+      "size": 173,
       "namespaceId": "lib/gene/device",
       "group": "Files and the OS"
     },
@@ -9306,7 +9324,7 @@
       "parent": "lib/gene/device",
       "title": "device/Buffer",
       "summary": "A typed device buffer with a backend, element type, and length.",
-      "size": 353,
+      "size": 332,
       "namespaceId": "lib/gene/device/Buffer",
       "group": "Files and the OS"
     },
@@ -9372,7 +9390,7 @@
       "parent": "lib/gene",
       "title": "docs",
       "summary": "Read the generated documentation corpus: the index, a page, a page's children, or full-text search. The corpus is build/docs/ in a checkout, or the copy installed beside the binary. These calls read files; they never load or run a documented module.",
-      "size": 960,
+      "size": 928,
       "namespaceId": "lib/gene/docs",
       "group": "Runtime and tooling"
     },
@@ -9493,7 +9511,7 @@
       "parent": "lib/gene",
       "title": "event",
       "summary": "Typed event buses, subscriptions, and event sinks.",
-      "size": 1313,
+      "size": 1181,
       "namespaceId": "lib/gene/event",
       "group": "Concurrency and events"
     },
@@ -9504,7 +9522,7 @@
       "parent": "lib/gene/event",
       "title": "$event/Bus",
       "summary": "An event bus: ($event/Bus) makes one, .subscribe registers a handler for an event type and its subtypes, .publish delivers an immutable snapshot of an event, and .close releases the handlers.",
-      "size": 700,
+      "size": 658,
       "namespaceId": "lib/gene/event",
       "group": "Concurrency and events"
     },
@@ -9581,7 +9599,7 @@
       "parent": "lib/gene/event",
       "title": "$event/CompositeSink",
       "summary": "",
-      "size": 190,
+      "size": 176,
       "namespaceId": "lib/gene/event",
       "group": "Concurrency and events"
     },
@@ -9636,7 +9654,7 @@
       "parent": "lib/gene/event",
       "title": "$event/EventBusClosedError",
       "summary": "",
-      "size": 200,
+      "size": 192,
       "namespaceId": "lib/gene/event",
       "group": "Concurrency and events"
     },
@@ -9658,7 +9676,7 @@
       "parent": "lib/gene/event",
       "title": "$event/EventFrozenError",
       "summary": "",
-      "size": 188,
+      "size": 180,
       "namespaceId": "lib/gene/event",
       "group": "Concurrency and events"
     },
@@ -9680,7 +9698,7 @@
       "parent": "lib/gene/event",
       "title": "$event/EventPublishError",
       "summary": "",
-      "size": 192,
+      "size": 184,
       "namespaceId": "lib/gene/event",
       "group": "Concurrency and events"
     },
@@ -9702,7 +9720,7 @@
       "parent": "lib/gene/event",
       "title": "$event/EventRecursionError",
       "summary": "",
-      "size": 200,
+      "size": 192,
       "namespaceId": "lib/gene/event",
       "group": "Concurrency and events"
     },
@@ -9724,7 +9742,7 @@
       "parent": "lib/gene/event",
       "title": "$event/EventSink",
       "summary": "",
-      "size": 147,
+      "size": 139,
       "namespaceId": "lib/gene/event",
       "group": "Concurrency and events"
     },
@@ -9746,7 +9764,7 @@
       "parent": "lib/gene/event",
       "title": "$event/EventTypeError",
       "summary": "",
-      "size": 180,
+      "size": 172,
       "namespaceId": "lib/gene/event",
       "group": "Concurrency and events"
     },
@@ -9779,7 +9797,7 @@
       "parent": "lib/gene/event",
       "title": "$event/NullSink",
       "summary": "",
-      "size": 109,
+      "size": 102,
       "namespaceId": "lib/gene/event",
       "group": "Concurrency and events"
     },
@@ -9812,7 +9830,7 @@
       "parent": "lib/gene/event",
       "title": "$event/RecordingSink",
       "summary": "",
-      "size": 253,
+      "size": 232,
       "namespaceId": "lib/gene/event",
       "group": "Concurrency and events"
     },
@@ -9856,7 +9874,7 @@
       "parent": "lib/gene/event",
       "title": "$event/Subscription",
       "summary": "",
-      "size": 192,
+      "size": 178,
       "namespaceId": "lib/gene/event",
       "group": "Concurrency and events"
     },
@@ -9889,7 +9907,7 @@
       "parent": "lib/gene/event",
       "title": "$event/SubscriptionError",
       "summary": "",
-      "size": 192,
+      "size": 184,
       "namespaceId": "lib/gene/event",
       "group": "Concurrency and events"
     },
@@ -9922,7 +9940,7 @@
       "parent": "lib/gene",
       "title": "ffi",
       "summary": "Load shared libraries and bind their C functions as native callables.",
-      "size": 431,
+      "size": 415,
       "namespaceId": "lib/gene/ffi",
       "group": "Packages and native code"
     },
@@ -9933,7 +9951,7 @@
       "parent": "lib/gene/ffi",
       "title": "ffi/Library",
       "summary": "A loaded shared library and its bound functions.",
-      "size": 310,
+      "size": 289,
       "namespaceId": "lib/gene/ffi/Library",
       "group": "Packages and native code"
     },
@@ -10054,7 +10072,7 @@
       "parent": "lib/gene",
       "title": "fs",
       "summary": "Filesystem operations: reading, writing, directories, links, metadata, locking, and watching.",
-      "size": 2790,
+      "size": 2572,
       "namespaceId": "lib/gene/fs",
       "group": "Files and the OS"
     },
@@ -10076,7 +10094,7 @@
       "parent": "lib/gene/fs",
       "title": "$fs/FsError",
       "summary": "",
-      "size": 143,
+      "size": 135,
       "namespaceId": "lib/gene/fs",
       "group": "Files and the OS"
     },
@@ -10098,7 +10116,7 @@
       "parent": "lib/gene/fs",
       "title": "$fs/FsFileLock",
       "summary": "",
-      "size": 144,
+      "size": 136,
       "namespaceId": "lib/gene/fs",
       "group": "Files and the OS"
     },
@@ -10120,7 +10138,7 @@
       "parent": "lib/gene/fs",
       "title": "$fs/FsLimitError",
       "summary": "",
-      "size": 163,
+      "size": 155,
       "namespaceId": "lib/gene/fs",
       "group": "Files and the OS"
     },
@@ -10142,7 +10160,7 @@
       "parent": "lib/gene/fs",
       "title": "$fs/FsWatcher",
       "summary": "",
-      "size": 219,
+      "size": 203,
       "namespaceId": "lib/gene/fs",
       "group": "Files and the OS"
     },
@@ -10175,7 +10193,7 @@
       "parent": "lib/gene/fs",
       "title": "$fs/WatcherClosed",
       "summary": "",
-      "size": 167,
+      "size": 159,
       "namespaceId": "lib/gene/fs",
       "group": "Files and the OS"
     },
@@ -10494,7 +10512,7 @@
       "parent": "lib/gene",
       "title": "html",
       "summary": "HTML nodes, escaping, and rendering.",
-      "size": 338,
+      "size": 316,
       "namespaceId": "lib/gene/html",
       "group": "Networking and the web"
     },
@@ -10549,7 +10567,7 @@
       "parent": "lib/gene",
       "title": "io",
       "summary": "Reader and writer protocols and the helpers that copy, flush, and open streams.",
-      "size": 1295,
+      "size": 1133,
       "namespaceId": "lib/gene/io",
       "group": "Files and the OS"
     },
@@ -10560,7 +10578,7 @@
       "parent": "lib/gene/io",
       "title": "$io/AsyncReader",
       "summary": "",
-      "size": 113,
+      "size": 106,
       "namespaceId": "lib/gene/io",
       "group": "Files and the OS"
     },
@@ -10582,7 +10600,7 @@
       "parent": "lib/gene/io",
       "title": "$io/AsyncWriter",
       "summary": "",
-      "size": 170,
+      "size": 156,
       "namespaceId": "lib/gene/io",
       "group": "Files and the OS"
     },
@@ -10637,7 +10655,7 @@
       "parent": "lib/gene/io",
       "title": "$io/IoBackpressure",
       "summary": "",
-      "size": 171,
+      "size": 163,
       "namespaceId": "lib/gene/io",
       "group": "Files and the OS"
     },
@@ -10659,7 +10677,7 @@
       "parent": "lib/gene/io",
       "title": "$io/IoBusy",
       "summary": "",
-      "size": 139,
+      "size": 131,
       "namespaceId": "lib/gene/io",
       "group": "Files and the OS"
     },
@@ -10681,7 +10699,7 @@
       "parent": "lib/gene/io",
       "title": "$io/IoClosed",
       "summary": "",
-      "size": 147,
+      "size": 139,
       "namespaceId": "lib/gene/io",
       "group": "Files and the OS"
     },
@@ -10703,7 +10721,7 @@
       "parent": "lib/gene/io",
       "title": "$io/IoError",
       "summary": "",
-      "size": 143,
+      "size": 135,
       "namespaceId": "lib/gene/io",
       "group": "Files and the OS"
     },
@@ -10725,7 +10743,7 @@
       "parent": "lib/gene/io",
       "title": "$io/IoResource",
       "summary": "The protocol of resources that close: close closes one, and wait_closed waits until its work is released.",
-      "size": 457,
+      "size": 441,
       "namespaceId": "lib/gene/io",
       "group": "Files and the OS"
     },
@@ -10780,7 +10798,7 @@
       "parent": "lib/gene/io",
       "title": "$io/TcpListener",
       "summary": "",
-      "size": 260,
+      "size": 244,
       "namespaceId": "lib/gene/io",
       "group": "Files and the OS"
     },
@@ -10912,7 +10930,7 @@
       "parent": "lib/gene/io",
       "title": "io/testing",
       "summary": "In-memory readers and writers for testing I/O code.",
-      "size": 557,
+      "size": 508,
       "namespaceId": "lib/gene/io/testing",
       "group": "Files and the OS"
     },
@@ -11011,7 +11029,7 @@
       "parent": "lib/gene",
       "title": "json",
       "summary": "JSON parsing and stringification.",
-      "size": 397,
+      "size": 373,
       "namespaceId": "lib/gene/json",
       "group": "Data formats"
     },
@@ -11022,7 +11040,7 @@
       "parent": "lib/gene/json",
       "title": "$json/JsonError",
       "summary": "",
-      "size": 157,
+      "size": 149,
       "namespaceId": "lib/gene/json",
       "group": "Data formats"
     },
@@ -11110,7 +11128,7 @@
       "parent": "lib/gene",
       "title": "list",
       "summary": "Constructs mutable Lists.",
-      "size": 212,
+      "size": 204,
       "namespaceId": "lib/gene/list",
       "group": "Collections"
     },
@@ -11132,7 +11150,7 @@
       "parent": "lib/gene",
       "title": "log",
       "summary": "Structured logging: levels, loggers, child loggers, and configurable sinks.",
-      "size": 1117,
+      "size": 996,
       "namespaceId": "lib/gene/log",
       "group": "Runtime and tooling"
     },
@@ -11429,7 +11447,7 @@
       "parent": "lib/gene",
       "title": "math",
       "summary": "Numeric functions: trigonometry, roots, rounding, min/max, and clamping. Angles are in radians, arguments must be numbers, and a function that works on whole numbers (abs, ceil, floor, max, min, round, sign) keeps an Int for an Int.",
-      "size": 2993,
+      "size": 2802,
       "namespaceId": "lib/gene/math",
       "group": "Numbers and ordering"
     },
@@ -11715,7 +11733,7 @@
       "parent": "lib/gene/native",
       "title": "native/ingress",
       "summary": "Native ingress subscriptions and their status.",
-      "size": 292,
+      "size": 277,
       "namespaceId": "lib/gene/native/ingress",
       "group": "Packages and native code"
     },
@@ -11726,7 +11744,7 @@
       "parent": "lib/gene/native/ingress",
       "title": "$native/ingress/Subscription",
       "summary": "",
-      "size": 206,
+      "size": 198,
       "namespaceId": "lib/gene/native/ingress",
       "group": "Packages and native code"
     },
@@ -11759,7 +11777,7 @@
       "parent": "lib/gene",
       "title": "net",
       "summary": "Low-level TCP helpers.",
-      "size": 226,
+      "size": 212,
       "namespaceId": "lib/gene/net",
       "group": "Networking and the web"
     },
@@ -11770,7 +11788,7 @@
       "parent": "lib/gene/net",
       "title": "net/http",
       "summary": "HTTP servers, requests, responses, routing, streaming, and WebSockets.",
-      "size": 1720,
+      "size": 1533,
       "namespaceId": "lib/gene/net/http",
       "group": "Networking and the web"
     },
@@ -11781,7 +11799,7 @@
       "parent": "lib/gene/net/http",
       "title": "$net/http/HttpError",
       "summary": "",
-      "size": 169,
+      "size": 161,
       "namespaceId": "lib/gene/net/http",
       "group": "Networking and the web"
     },
@@ -11836,7 +11854,7 @@
       "parent": "lib/gene/net/http",
       "title": "$net/http/Server",
       "summary": "",
-      "size": 122,
+      "size": 115,
       "namespaceId": "lib/gene/net/http",
       "group": "Networking and the web"
     },
@@ -12089,7 +12107,7 @@
       "parent": "lib/gene/net",
       "title": "net/http_client",
       "summary": "HTTP clients: one-shot requests, streaming, and reusable connections.",
-      "size": 704,
+      "size": 659,
       "namespaceId": "lib/gene/net/http_client",
       "group": "Networking and the web"
     },
@@ -12111,7 +12129,7 @@
       "parent": "lib/gene/net/http_client",
       "title": "$net/http_client/Client",
       "summary": "",
-      "size": 277,
+      "size": 261,
       "namespaceId": "lib/gene/net/http_client",
       "group": "Networking and the web"
     },
@@ -12144,7 +12162,7 @@
       "parent": "lib/gene/net/http_client",
       "title": "$net/http_client/HttpClientError",
       "summary": "",
-      "size": 214,
+      "size": 206,
       "namespaceId": "lib/gene/net/http_client",
       "group": "Networking and the web"
     },
@@ -12221,7 +12239,7 @@
       "parent": "lib/gene",
       "title": "node",
       "summary": "Nodes: the shared representation of code and data.",
-      "size": 477,
+      "size": 433,
       "namespaceId": "lib/gene/node",
       "group": "Collections"
     },
@@ -12331,7 +12349,7 @@
       "parent": "lib/gene",
       "title": "order",
       "summary": "Ordering: comparison and stable sorting.",
-      "size": 514,
+      "size": 490,
       "namespaceId": "lib/gene/order",
       "group": "Numbers and ordering"
     },
@@ -12375,7 +12393,7 @@
       "parent": "lib/gene",
       "title": "os",
       "summary": "Operating-system access: environment, processes, signals, clocks, and standard input.",
-      "size": 1920,
+      "size": 1712,
       "namespaceId": "lib/gene/os",
       "group": "Files and the OS"
     },
@@ -12386,7 +12404,7 @@
       "parent": "lib/gene/os",
       "title": "$os/OsError",
       "summary": "",
-      "size": 143,
+      "size": 135,
       "namespaceId": "lib/gene/os",
       "group": "Files and the OS"
     },
@@ -12716,7 +12734,7 @@
       "parent": "lib/gene",
       "title": "output_kind",
       "summary": "Classifies displayed text as JSON, Gene source, Markdown, or plain text.",
-      "size": 2391,
+      "size": 2287,
       "namespaceId": "lib/gene/output_kind",
       "group": "Text and parsing"
     },
@@ -12881,7 +12899,7 @@
       "parent": "lib/gene",
       "title": "parse",
       "summary": "Parsing helpers for integers and Gene source.",
-      "size": 582,
+      "size": 544,
       "namespaceId": "lib/gene/parse",
       "group": "Text and parsing"
     },
@@ -12892,7 +12910,7 @@
       "parent": "lib/gene/parse",
       "title": "$parse/ParseError",
       "summary": "",
-      "size": 164,
+      "size": 156,
       "namespaceId": "lib/gene/parse",
       "group": "Text and parsing"
     },
@@ -12958,7 +12976,7 @@
       "parent": "lib/gene",
       "title": "path",
       "summary": "Path strings: joining, normalization, parents, extensions, and relative paths.",
-      "size": 760,
+      "size": 707,
       "namespaceId": "lib/gene/path",
       "group": "Files and the OS"
     },
@@ -12969,7 +12987,7 @@
       "parent": "lib/gene/path",
       "title": "$path/PathError",
       "summary": "",
-      "size": 157,
+      "size": 149,
       "namespaceId": "lib/gene/path",
       "group": "Files and the OS"
     },
@@ -13057,7 +13075,7 @@
       "parent": "lib/gene",
       "title": "pkg",
       "summary": "The package model: manifests, dependencies, materialized resources, and native products.",
-      "size": 767,
+      "size": 695,
       "namespaceId": "lib/gene/pkg",
       "group": "Packages and native code"
     },
@@ -13068,7 +13086,7 @@
       "parent": "lib/gene/pkg",
       "title": "$pkg/MaterializedResource",
       "summary": "",
-      "size": 311,
+      "size": 295,
       "namespaceId": "lib/gene/pkg",
       "group": "Packages and native code"
     },
@@ -13101,7 +13119,7 @@
       "parent": "lib/gene/pkg",
       "title": "$pkg/PackageResourceError",
       "summary": "",
-      "size": 198,
+      "size": 190,
       "namespaceId": "lib/gene/pkg",
       "group": "Packages and native code"
     },
@@ -13288,7 +13306,7 @@
       "parent": "lib/gene",
       "title": "regex",
       "summary": "Regular expressions: matching, finding, replacing, and splitting.",
-      "size": 408,
+      "size": 373,
       "namespaceId": "lib/gene/regex",
       "group": "Text and parsing"
     },
@@ -13354,7 +13372,7 @@
       "parent": "lib/gene",
       "title": "repl",
       "summary": "REPL sessions: opening, evaluating, binding, formatting, and closing.",
-      "size": 689,
+      "size": 612,
       "namespaceId": "lib/gene/repl",
       "group": "Runtime and tooling"
     },
@@ -13508,7 +13526,7 @@
       "parent": "lib/gene",
       "title": "runtime",
       "summary": "Runtime reflection and control: declarations, signatures, messages, modules, and sandboxing.",
-      "size": 1593,
+      "size": 1477,
       "namespaceId": "lib/gene/runtime",
       "group": "Runtime and tooling"
     },
@@ -13706,7 +13724,7 @@
       "parent": "lib/gene",
       "title": "serde",
       "summary": "Serialize Gene values to data and read them back.",
-      "size": 719,
+      "size": 660,
       "namespaceId": "lib/gene/serde",
       "group": "Data formats"
     },
@@ -13717,7 +13735,7 @@
       "parent": "lib/gene/serde",
       "title": "$serde/SerdeError",
       "summary": "",
-      "size": 164,
+      "size": 156,
       "namespaceId": "lib/gene/serde",
       "group": "Data formats"
     },
@@ -13860,7 +13878,7 @@
       "parent": "lib/gene",
       "title": "store",
       "summary": "The Store protocol for key-value stores, and StoreError.",
-      "size": 430,
+      "size": 393,
       "namespaceId": "lib/gene/store",
       "group": "Storage"
     },
@@ -13871,7 +13889,7 @@
       "parent": "lib/gene/store",
       "title": "$store/Store",
       "summary": "",
-      "size": 488,
+      "size": 425,
       "namespaceId": "lib/gene/store",
       "group": "Storage"
     },
@@ -13992,7 +14010,7 @@
       "parent": "lib/gene/store",
       "title": "$store/StoreError",
       "summary": "",
-      "size": 164,
+      "size": 156,
       "namespaceId": "lib/gene/store",
       "group": "Storage"
     },
@@ -14025,7 +14043,7 @@
       "parent": "lib/gene/store",
       "title": "store/fs",
       "summary": "A filesystem-backed key-value store.",
-      "size": 536,
+      "size": 504,
       "namespaceId": "lib/gene/store/fs",
       "group": "Storage"
     },
@@ -14047,7 +14065,7 @@
       "parent": "lib/gene/store/fs",
       "title": "$store/fs/Store",
       "summary": "The key-value store protocol: put, get, has?, delete, keys, and clear work on named records, checkpoint and load_checkpoint save and restore them, and close closes the store.",
-      "size": 1242,
+      "size": 1170,
       "namespaceId": "lib/gene/store/fs",
       "group": "Storage"
     },
@@ -14157,7 +14175,7 @@
       "parent": "lib/gene/store/fs",
       "title": "$store/fs/StoreError",
       "summary": "",
-      "size": 173,
+      "size": 165,
       "namespaceId": "lib/gene/store/fs",
       "group": "Storage"
     },
@@ -14201,7 +14219,7 @@
       "parent": "lib/gene/store",
       "title": "store/sqlite",
       "summary": "A SQLite-backed key-value store.",
-      "size": 374,
+      "size": 344,
       "namespaceId": "lib/gene/store/sqlite",
       "group": "Storage"
     },
@@ -14223,7 +14241,7 @@
       "parent": "lib/gene/store/sqlite",
       "title": "$store/sqlite/Store",
       "summary": "",
-      "size": 899,
+      "size": 827,
       "namespaceId": "lib/gene/store/sqlite",
       "group": "Storage"
     },
@@ -14333,7 +14351,7 @@
       "parent": "lib/gene/store/sqlite",
       "title": "$store/sqlite/StoreError",
       "summary": "",
-      "size": 185,
+      "size": 177,
       "namespaceId": "lib/gene/store/sqlite",
       "group": "Storage"
     },
@@ -14366,7 +14384,7 @@
       "parent": "lib/gene",
       "title": "str",
       "summary": "String operations: searching, comparing, splitting and joining, replacing, trimming, padding, case conversion, character and byte slices, radix formatting, and UTF-8 buffer conversion.",
-      "size": 2757,
+      "size": 2597,
       "namespaceId": "lib/gene/str",
       "group": "Text and parsing"
     },
@@ -14597,7 +14615,7 @@
       "parent": "lib/gene",
       "title": "stream",
       "summary": "Lazy Streams: pulling, mapping, filtering, taking, and closing.",
-      "size": 607,
+      "size": 550,
       "namespaceId": "lib/gene/stream",
       "group": "Collections"
     },
@@ -14696,7 +14714,7 @@
       "parent": "lib/gene",
       "title": "sync",
       "summary": "Synchronization primitives such as a gate and tracked work.",
-      "size": 255,
+      "size": 240,
       "namespaceId": "lib/gene/sync",
       "group": "Concurrency and events"
     },
@@ -14740,7 +14758,7 @@
       "parent": "lib/gene",
       "title": "temporal",
       "summary": "Date and time arithmetic, RFC 3339 parsing and formatting, and time-zone conversion.",
-      "size": 692,
+      "size": 636,
       "namespaceId": "lib/gene/temporal",
       "group": "Time"
     },
@@ -14839,7 +14857,7 @@
       "parent": "lib/gene",
       "title": "terminal",
       "summary": "Interactive terminals: sessions, input, output, resizing, signals, and stopping.",
-      "size": 1076,
+      "size": 956,
       "namespaceId": "lib/gene/terminal",
       "group": "Files and the OS"
     },
@@ -14861,7 +14879,7 @@
       "parent": "lib/gene/terminal",
       "title": "$terminal/TerminalError",
       "summary": "",
-      "size": 185,
+      "size": 177,
       "namespaceId": "lib/gene/terminal",
       "group": "Files and the OS"
     },
@@ -15048,7 +15066,7 @@
       "parent": "lib/gene",
       "title": "test",
       "summary": "The test framework: assertions, groups, examples, hooks, and running suites.",
-      "size": 1396,
+      "size": 1298,
       "namespaceId": "lib/gene/test",
       "group": "Runtime and tooling"
     },
@@ -15059,7 +15077,7 @@
       "parent": "lib/gene/test",
       "title": "$test/AssertionFault",
       "summary": "",
-      "size": 177,
+      "size": 169,
       "namespaceId": "lib/gene/test",
       "group": "Runtime and tooling"
     },
@@ -15334,7 +15352,7 @@
       "parent": "lib/gene",
       "title": "url",
       "summary": "URL components and query-string encoding and decoding.",
-      "size": 428,
+      "size": 392,
       "namespaceId": "lib/gene/url",
       "group": "Networking and the web"
     },
@@ -15345,7 +15363,7 @@
       "parent": "lib/gene/url",
       "title": "$url/UrlError",
       "summary": "",
-      "size": 150,
+      "size": 142,
       "namespaceId": "lib/gene/url",
       "group": "Networking and the web"
     },
@@ -15411,7 +15429,7 @@
       "parent": "lib/gene",
       "title": "web",
       "summary": "The web profile: assets, URLs, scripts, stylesheets, and published routes.",
-      "size": 612,
+      "size": 549,
       "namespaceId": "lib/gene/web",
       "group": "Networking and the web"
     },
