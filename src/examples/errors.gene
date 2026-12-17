@@ -1,0 +1,39 @@
+# Errors are values of a type whose parent is Error
+(type DivideByZero : Error)
+
+(fn safe_div [a b]
+  (try
+    (if (== b 0)
+      (fail (DivideByZero ^_msg "Division by zero")))
+    (/ a b)
+  catch DivideByZero
+    ($println "Caught:" $err/.message)
+    nil))
+
+($println (safe_div 10 2))     # 5
+($println (safe_div 10 0))     # nil (after printing "Caught: ...")
+
+# (fail "text") raises an AdHocError. catch names an error type, so
+# (catch Str ...) is rejected: only Throwable types can be caught
+(fn parse [text]
+  (try
+    (if (== text "") (fail "empty input"))
+    text
+  catch AdHocError $err/.message))
+($println (parse ""))
+
+# Enums model values that are one of several shapes
+(enum Result (Ok Int) (Err Str))
+
+(fn divide [a b] : Result
+  (if (== b 0)
+    (Result/Err "Division by zero")
+    else (Result/Ok (/ a b))))
+
+(fn show [r : Result] : Str
+  (match r
+    when (Result/Ok v) $"ok ${v}"
+    when (Result/Err e) $"error: ${e}"
+    else "unknown"))
+($println (show (divide 10 2)))
+($println (show (divide 10 0)))

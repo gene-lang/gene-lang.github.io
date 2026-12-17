@@ -1,0 +1,8 @@
+(type Point ^props {^x Int ^y Int}
+  (message to_s [] : Str
+    $"Point(${self/x}, ${self/y})"))
+
+(let p (Point ^x 3 ^y 4))
+($println (p .to_s))                         # Point(3, 4)
+($println p/x p/y)                           # 3 4
+($println (match p when (q : Point) "a Point" else "other"))

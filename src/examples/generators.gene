@@ -1,0 +1,24 @@
+# ^^generator makes a function return a lazy Stream; yield produces items
+(fn ^^generator count_to [limit]
+  (var i 0)
+  (while (< i limit)
+    (yield i)
+    (set i (+ i 1))))
+
+($println ((count_to 5) -> $into []))    # [0 1 2 3 4]
+
+# Streams are lazy, so an endless one is fine until you take from it
+(fn ^^generator fibonacci []
+  (var a 0)
+  (var b 1)
+  (while true
+    (yield a)
+    (let next (+ a b))
+    (set a b)
+    (set b next)))
+
+($println ((fibonacci) -> $take 10 -> $into []))
+
+# Pipelines: -> calls a function, => maps each item
+($println (($range 1 7) => (fn [n] (* n n)) -> $into []))   # [1 4 9 16 25 36]
+($println ((fibonacci) -> $filter (fn [n] (== (// n 2) 0)) -> $take 5 -> $into []))

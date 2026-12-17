@@ -1,0 +1,21 @@
+# quote keeps code as data
+(let expr (quote (if (> x 0) "positive" else "negative")))
+($println expr)
+($println ($head expr) ($body expr))
+
+# A node has a head, properties, and body items
+(let user (quote (User ^name "Alice" ^age 30 "admin")))
+($println user/.head user/name user/age user/.body)
+
+# Quasiquote builds code from pieces
+(let n 5)
+($println `(+ %n 1))                     # (+ 5 1)
+
+# Code is data, so it can be evaluated in an environment
+(let scope (env ^bindings {^x 20}))
+($println (eval (quote (+ x 2)) ^in scope))   # 22
+
+# A macro runs at compile time and returns code
+(macro unless [condition body...]
+  `(if_not %condition %body...))
+(unless false ($println "unless ran the body"))

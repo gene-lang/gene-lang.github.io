@@ -1,0 +1,4 @@
+($println (show (safe_div 10 2)))     # => Ok 5
+($println (show (safe_div 10 0)))     # => Err Division by zero
+($println (show (safe_head [42 43])))  # => Some 42
+($println (show (safe_head [])))       # => None

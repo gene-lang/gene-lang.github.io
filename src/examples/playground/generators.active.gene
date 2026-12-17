@@ -1,0 +1,8 @@
+# Count 0..9
+($println ((count_to 10) -> $into []))
+
+# First 6 squares
+($println ((squares 6) -> $into []))
+
+# The endless Fibonacci Stream, cut off by $take
+($println ((fibonacci) -> $take 12 -> $into []))

@@ -1,0 +1,17 @@
+# Numeric utility functions
+(fn abs [x]
+  (if (< x 0) (* x -1) else x))
+
+(fn max [a b]
+  (if (> a b) a else b))
+
+(fn min [a b]
+  (if (< a b) a else b))
+
+(fn clamp [x lo hi]
+  (max lo (min hi x)))
+
+(fn sum [nums]
+  (var total 0)
+  (for n in nums (set total (+ total n)))
+  total)

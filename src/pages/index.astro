@@ -1,6 +1,7 @@
 ---
 import Layout from '../layouts/Layout.astro';
 import CodeRunner from '../components/CodeRunner.astro';
+import showcase from '../examples/showcase.gene?raw';
 
 const featureHighlights = [
 	{
@@ -38,22 +39,7 @@ const ecosystem = [
 	},
 ];
 
-const showcaseCode = `# Variables & string interpolation
-(var name "Gene")
-(var year 2026)
-(println "Welcome to #{name} (#{year})!")
-
-# Closures capture their environment
-(fn make_adder [x]
-  (fn [y] (x + y)))
-(var add10 (make_adder 10))
-(println (add10 5))          # => 15
-
-# Built-in collection methods
-(var nums [1 2 3 4 5])
-(println (nums .map (fn [x] (x * 2))))       # => [2 4 6 8 10]
-(println (nums .filter (fn [x] (x > 3))))    # => [4 5]
-(println (nums .reduce 0 (fn [acc x] (acc + x))))  # => 15`;
+const showcaseCode = showcase;
 ---
 
 <Layout title="Gene Programming Language" description="Gene is an AI-native Lisp with a NaN-boxed bytecode VM, homoiconic design, capability sandboxing, and WASM support.">

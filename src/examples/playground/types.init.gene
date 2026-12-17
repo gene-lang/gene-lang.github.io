@@ -1,0 +1,12 @@
+(protocol Shape
+  (message area [] : Float)
+  (message describe [] : Str
+    $"A shape with area ${(self .Shape:area)}"))
+
+(type Circle ^props {^radius Float})
+(impl Shape for Circle
+  (message area [] : Float (* 3.14159 self/radius self/radius)))
+
+(type Rect ^props {^w Float ^h Float})
+(impl Shape for Rect
+  (message area [] : Float (* self/w self/h)))

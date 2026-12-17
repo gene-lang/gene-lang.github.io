@@ -1,0 +1,25 @@
+(enum Option (Some Any) None)
+(enum Result (Ok Any) (Err Str))
+
+(type DivideByZero : Error)
+
+(fn safe_div [a b]
+  (try
+    (if (== b 0)
+      (fail (DivideByZero ^_msg "Division by zero")))
+    (Result/Ok (/ a b))
+  catch DivideByZero
+    (Result/Err $err/.message)))
+
+(fn safe_head [xs]
+  (if (== ($size xs) 0)
+    Option/None
+    else (Option/Some (xs .get 0))))
+
+(fn show [v]
+  (match v
+    when (Result/Ok x) $"Ok ${x}"
+    when (Result/Err e) $"Err ${e}"
+    when (Option/Some x) $"Some ${x}"
+    when Option/None "None"
+    else "?"))

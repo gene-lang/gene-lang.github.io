@@ -1,0 +1,9 @@
+# spawn starts a task, await waits for its value
+(let task (spawn (+ 10 20)))
+($println "10 + 20 =" (await task))
+
+# A scope owns the tasks spawned inside it
+(scope
+  (let a (spawn (sum_to 10)))
+  (let b (spawn (sum_to 100)))
+  ($println "sums:" (await a) (await b)))

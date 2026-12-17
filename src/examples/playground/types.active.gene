@@ -1,0 +1,7 @@
+(let c (Circle ^radius 5.0))
+($println (c .Shape:area))            # => 78.53975
+($println (c .Shape:describe))
+
+(let r (Rect ^w 4.0 ^h 6.0))
+($println (r .Shape:area))            # => 24.0
+($println (r .Shape:describe))

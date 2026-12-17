@@ -1,0 +1,38 @@
+# match picks the first matching branch
+(fn describe [n]
+  (match n
+    when 0 "zero"
+    when 1 "one"
+    when 2 "two"
+    else "many"))
+($println (describe 0) (describe 2) (describe 99))   # zero two many
+
+# if is an expression
+(let score 85)
+(let grade
+  (if (>= score 90) "A"
+    elif (>= score 80) "B"
+    elif (>= score 70) "C"
+    else "F"))
+($println "Grade:" grade)                # Grade: B
+
+# Patterns can destructure lists and maps
+(fn shape_of [v]
+  (match v
+    when [] "empty list"
+    when [only] $"one item: ${only}"
+    when [first rest...] $"${first}, then $($size rest) more"
+    when {^name name} $"named ${name}"
+    else "something else"))
+($println (shape_of []))
+($println (shape_of [7]))
+($println (shape_of [10 20 30]))
+($println (shape_of {^name "Ada"}))
+
+# for loops destructure too
+(let [first second] ["apple" "banana"])
+($println first second)                  # apple banana
+
+(let scores {^Ada 7 ^Grace 9})
+(map_for [name score] in scores
+  ($println $"${name}: ${score}"))

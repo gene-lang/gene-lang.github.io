@@ -1,34 +1,13 @@
 ---
 import Layout from '../layouts/Layout.astro';
 import CodeRunner from '../components/CodeRunner.astro';
+import hello from '../examples/hello.gene?raw';
+import features from '../examples/features.gene?raw';
+import point from '../examples/point.gene?raw';
 
-const helloCode = `(println "Hello from Gene!")`;
-
-const featuresCode = `# Variables and string interpolation
-(var name "Gene")
-(println "Hello, #{name}!")
-
-# Functions with closures
-(fn make_adder [x]
-  (fn [y] (x + y)))
-(var add5 (make_adder 5))
-(println (add5 10))         # => 15
-
-# Collection methods
-(var nums [1 2 3 4 5])
-(println (nums .map (fn [x] (x * 2))))   # => [2 4 6 8 10]
-(println (nums .filter (fn [x] (x > 3)))) # => [4 5]`;
-
-const classCode = `(class Point
-  (ctor [x y]
-    (/x = x)
-    (/y = y))
-  (method to_s []
-    ("Point(" .append (str /x) ", " (str /y) ")")))
-
-(var p (new Point 3 4))
-(println p/.to_s)           # => Point(3, 4)
-(println (p is Point))      # => true`;
+const helloCode = hello;
+const featuresCode = features;
+const classCode = point;
 ---
 
 <Layout
@@ -51,7 +30,7 @@ const classCode = `(class Point
 		<h2>1. Install prerequisites</h2>
 		<ul>
 			<li>
-				Install <a href="https://nim-lang.org/install.html" rel="noopener">Nim 2.0 or newer</a> — use
+				Install <a href="https://nim-lang.org/install.html" rel="noopener">Nim 2.4.2 or newer</a> — use
 				<code>choosenim</code> for easy version management.
 			</li>
 			<li>Ensure a C compiler is available (<code>clang</code> or <code>gcc</code>).</li>
@@ -63,7 +42,7 @@ const classCode = `(class Point
 		<h2>2. Clone the repository</h2>
 		<pre aria-label="Clone the Gene repository">
 <code class="language-bash">git clone https://github.com/gene-lang/gene.git
-cd genex</code>
+cd gene</code>
 		</pre>
 		<p>If you are contributing, fork the repository first and add your fork as the <code>origin</code> remote.</p>
 	</section>
@@ -71,21 +50,21 @@ cd genex</code>
 	<section class="step">
 		<h2>3. Build the Gene runtime</h2>
 		<p>
-			Gene ships as a Nim project. Use <code>nimble</code> to build the bytecode VM and CLI tooling.
+			Gene ships as a Nim project. Use <code>nimble</code> to build the <code>gene</code> CLI and its companion tools.
 		</p>
 		<pre aria-label="Build the Gene executable">
 <code class="language-bash"># Debug build (faster to compile)
 nimble build
 
-# Release build (faster to run)
-nimble build -d:release</code>
+# Instrumented debug build (much slower to run)
+nimble debug</code>
 		</pre>
 		<p>
 			The compiled binary lands in <code>bin/gene</code>. You can also build the WASM module for
 			browser use:
 		</p>
 		<pre aria-label="Build the WASM module">
-<code class="language-bash">nimble wasm   # produces web/gene_wasm.js + web/gene_wasm.wasm</code>
+<code class="language-bash">nimble wasm   # needs Emscripten; produces web/gene.js + web/gene.wasm</code>
 		</pre>
 	</section>
 
@@ -93,15 +72,16 @@ nimble build -d:release</code>
 		<h2>4. Verify your installation</h2>
 		<p>Run the CLI to confirm everything is wired up:</p>
 		<pre aria-label="Verify the Gene CLI">
-<code class="language-bash">./bin/gene help
-./bin/gene eval '(println "Hello, Gene!")'</code>
+<code class="language-bash">./bin/gene --version
+./bin/gene eval '($println "Hello, Gene!")'</code>
 		</pre>
 		<p>Gene provides these main commands:</p>
 		<ul>
 			<li><code>run &lt;file&gt;</code> — compile and execute a <code>.gene</code> program</li>
 			<li><code>eval &lt;code&gt;</code> — evaluate an inline Gene expression</li>
-			<li><code>repl</code> — interactive REPL with breakpoint support</li>
-			<li><code>pipe</code> — read Gene code from stdin for Unix pipeline processing</li>
+			<li><code>repl</code> — read source from stdin, a line at a time, and print each result</li>
+			<li><code>test</code> — run the <code>*_spec.gene</code> examples</li>
+			<li><code>doc</code> — print a module's docs, or search the built-in book and reference</li>
 		</ul>
 	</section>
 
@@ -128,7 +108,7 @@ nimble build -d:release</code>
 		<h3>Variables, closures &amp; collections</h3>
 		<CodeRunner code={featuresCode} />
 
-		<h3>Classes &amp; OOP</h3>
+		<h3>Types &amp; messages</h3>
 		<CodeRunner code={classCode} />
 	</section>
 
@@ -140,16 +120,13 @@ nimble build -d:release</code>
 				it live in the browser.
 			</li>
 			<li>
-				Read the <a href="/docs">documentation</a> for generators, capability sandboxing, and
-				checkpoint/resume.
+				Read the <a href="/docs">documentation</a> for types, errors, tasks, and code as data.
 			</li>
 			<li>
-				Explore <code>examples/full.gene</code> in the repository — a 700-line runnable reference
-				covering every language feature.
+				Run <code>./bin/gene doc index</code> to browse the book and reference from the command line.
 			</li>
 			<li>
-				Run <code>./bin/gene repl</code> for an interactive shell with breakpoint support and
-				<code>--repl-on-error</code> mode.
+				Run <code>./bin/gene --help</code> to list every command.
 			</li>
 		</ul>
 	</section>

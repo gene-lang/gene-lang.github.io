@@ -1,0 +1,18 @@
+# Bindings and string interpolation
+(let name "Gene")
+(let year 2026)
+($println $"Welcome to ${name} (${year})!")
+
+# Closures capture their environment
+(fn make_adder [x]
+  (fn [y] (+ x y)))
+(let add10 (make_adder 10))
+($println (add10 5))                         # 15
+
+# Collection functions take the collection first
+(let nums [1 2 3 4 5])
+($println ($map nums (fn [x] (* x 2))))      # [2 4 6 8 10]
+($println ($filter nums (fn [x] (> x 3))))   # [4 5]
+
+# Pipelines: -> calls a function, => maps each item
+($println (nums => (fn [x] (* x x)) -> $into []))   # [1 4 9 16 25]

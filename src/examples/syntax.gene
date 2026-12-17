@@ -1,0 +1,20 @@
+# Text and string interpolation
+(let name "Gene")
+(let year 2026)
+($println $"Hello from ${name} (${year})!")
+
+# Arithmetic is prefix: the operator comes first
+($println (+ 5 (* 3 2)))       # 11
+($println (/ 7 2) (/ 7.0 2))   # 3 3.5  (Int division, then Float)
+($println (// 7 2))            # 1     (remainder)
+($println (< 1 2 3))           # true
+
+# Lists and maps
+(let arr [1 2 3 4 5])
+(let m {^lang "Gene" ^year 2026})
+($println arr/2 m/lang)        # 3 Gene
+($println arr/.size)           # 5
+
+# Missing keys read as nil, and ?? supplies a default
+($println m/missing)                     # nil
+($println (?? m/missing "fallback"))     # fallback

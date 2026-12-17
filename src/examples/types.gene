@@ -1,0 +1,25 @@
+(type Animal ^props {^name Str}
+  (message speak [] : Str "..."))
+
+(type Dog : Animal ^props {^breed Str}
+  (message speak [] : Str ^^override
+    $"Woof! I am ${self/name}"))
+
+(type LoudDog : Dog
+  (message speak [] : Str ^^override
+    $"$(super .speak)!!!"))
+
+(let dog (LoudDog ^name "Rex" ^breed "lab"))
+($println (dog .speak))                  # Woof! I am Rex!!!
+($println (match dog when (a : Animal) "an Animal" else "not an Animal"))
+
+# A protocol is a set of messages types can promise to answer
+(protocol Shape
+  (message area [] : Float))
+
+(type Rect ^props {^w Float ^h Float})
+(impl Shape for Rect
+  (message area [] : Float (* self/w self/h)))
+
+(let r (Rect ^w 4.0 ^h 6.0))
+($println (r .Shape:area))               # 24.0

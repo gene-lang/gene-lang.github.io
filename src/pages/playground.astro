@@ -1,175 +1,32 @@
 ---
 import Layout from '../layouts/Layout.astro';
+import mathInit from '../examples/playground/math.init.gene?raw';
+import mathActive from '../examples/playground/math.active.gene?raw';
+import typesInit from '../examples/playground/types.init.gene?raw';
+import typesActive from '../examples/playground/types.active.gene?raw';
+import generatorsInit from '../examples/playground/generators.init.gene?raw';
+import generatorsActive from '../examples/playground/generators.active.gene?raw';
+import errorsInit from '../examples/playground/errors.init.gene?raw';
+import errorsActive from '../examples/playground/errors.active.gene?raw';
+import tasksInit from '../examples/playground/tasks.init.gene?raw';
+import tasksActive from '../examples/playground/tasks.active.gene?raw';
 
 const presets = [
 	{
 		id: 'empty',
 		label: 'Empty',
 		init: '',
-		active: '# Write your Gene code here\n(println "Hello, Gene!")',
+		active: '# Write your Gene code here\n($println "Hello, Gene!")',
 	},
-	{
-		id: 'math',
-		label: 'Math Utilities',
-		init: `# Numeric utility functions
-(fn abs [x]
-  (if (x < 0) (x * -1) else x))
-
-(fn max [a b]
-  (if (a > b) a else b))
-
-(fn min [a b]
-  (if (a < b) a else b))
-
-(fn clamp [x lo hi]
-  (max lo (min hi x)))
-
-(fn sum [nums]
-  (nums .reduce 0 (fn [acc n] (acc + n))))`,
-		active: `(println (abs -5))           # => 5
-(println (max 3 7))           # => 7
-(println (min 3 7))           # => 3
-(println (clamp 15 0 10))     # => 10
-(println (sum [1 2 3 4 5]))   # => 15`,
-	},
-	{
-		id: 'oop',
-		label: 'Classes & OOP',
-		init: `(class Shape
-  (ctor [color = "black"]
-    (/color = color))
-  (abstract method area [])
-  (method describe []
-    "A #{/color} shape with area #{/area}"))
-
-(class Circle < Shape
-  (ctor [radius color = "blue"]
-    (super color)
-    (/radius = radius))
-  (method area []
-    (3.14159 * /radius * /radius)))
-
-(class Rect < Shape
-  (ctor [w h color = "red"]
-    (super color)
-    (/w = w)
-    (/h = h))
-  (method area []
-    (/w * /h)))`,
-		active: `(var c (new Circle 5))
-(println c/.area)             # => 78.53975
-(println c/.describe)
-
-(var r (new Rect 4 6))
-(println r/.area)             # => 24
-(println r/.describe)
-
-(println (c is Shape))        # => true`,
-	},
-	{
-		id: 'generators',
-		label: 'Generators',
-		init: `(fn* range [start end]
-  (var i start)
-  (loop
-    (if (i >= end) (break))
-    (yield i)
-    (i += 1)))
-
-(fn* squares [n]
-  (var i 0)
-  (loop
-    (if (i >= n) (break))
-    (yield (i * i))
-    (i += 1)))
-
-(fn* fibonacci [limit]
-  (var a 0)
-  (var b 1)
-  (loop
-    (if (a >= limit) (break))
-    (yield a)
-    (var next (a + b))
-    (a = b)
-    (b = next)))`,
-		active: `# Range 0..9
-(for i in (range 0 10)
-  (print i " "))
-(println)
-
-# First 6 squares
-(for s in (squares 6)
-  (print s " "))
-(println)
-
-# Fibonacci below 100
-(for n in (fibonacci 100)
-  (print n " "))
-(println)`,
-	},
-	{
-		id: 'enums',
-		label: 'Enums & Error Handling',
-		init: `(enum Option
-  (Some value)
-  None)
-
-(enum Result
-  (Ok value)
-  (Err message))
-
-(fn safe_div [a b]
-  (try
-    (if (b == 0)
-      (throw "Division by zero"))
-    (Result/Ok (a / b))
-  catch String
-    (Result/Err $ex)))
-
-(fn safe_head [arr]
-  (if (arr/.length == 0)
-    Option/None
-    (Option/Some arr/0)))`,
-		active: `(var r1 (safe_div 10 2))
-(println r1/tag r1/values/0)  # => Ok 5
-
-(var r2 (safe_div 10 0))
-(println r2/tag r2/values/0)  # => Err Division by zero
-
-(var h1 (safe_head [42 43 44]))
-(println h1/tag h1/values/0)  # => Some 42
-
-(var h2 (safe_head []))
-(println h2/tag)               # => None`,
-	},
-	{
-		id: 'async',
-		label: 'Async / Await',
-		init: `(fn async_add [a b]
-  (async (a + b)))
-
-(fn async_sum [nums]
-  (async
-    (nums .reduce 0 (fn [acc x] (acc + x)))))
-
-(fn compute_to [n]
-  (async
-    (var result 0)
-    (for i in (1 .. n)
-      (result += i))
-    result))`,
-		active: `(var sum (await (async_add 10 20)))
-(println "10 + 20 =" sum)
-
-(var total (await (async_sum [1 2 3 4 5])))
-(println "sum of [1..5] =" total)
-
-(println "1..10 sum:" (await (compute_to 10)))`,
-	},
+	{ id: 'math', label: 'Math Utilities', init: mathInit, active: mathActive },
+	{ id: 'types', label: 'Types & Protocols', init: typesInit, active: typesActive },
+	{ id: 'generators', label: 'Generators', init: generatorsInit, active: generatorsActive },
+	{ id: 'errors', label: 'Enums & Error Handling', init: errorsInit, active: errorsActive },
+	{ id: 'tasks', label: 'Tasks', init: tasksInit, active: tasksActive },
 ];
 
 const defaultInit = '';
-const defaultActive = '# Write your Gene code here\n(println "Hello, Gene!")';
+const defaultActive = '# Write your Gene code here\n($println "Hello, Gene!")';
 ---
 
 <Layout

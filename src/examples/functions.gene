@@ -1,0 +1,23 @@
+# Named function
+(fn add [a b] (+ a b))
+($println (add 3 4))                    # 7
+
+# Default parameters and named arguments
+(fn greet [name = "World" ^ending : Str = "!"]
+  ($println $"Hello, ${name}${ending}"))
+(greet)                                  # Hello, World!
+(greet "Alice" ^ending "?")              # Hello, Alice?
+
+# Closures capture their environment
+(fn make_adder [x]
+  (fn [y] (+ x y)))
+(let add10 (make_adder 10))
+($println (add10 5))                     # 15
+
+# Collection functions take the collection first
+(let nums [1 2 3 4 5])
+($println ($map nums (fn [x] (* x 2))))      # [2 4 6 8 10]
+($println ($filter nums (fn [x] (> x 3))))   # [4 5]
+
+# Pipelines chain steps: -> passes the value, => maps each item
+($println (nums -> $filter (fn [x] (> x 1)) => (fn [x] (* x x)) -> $into []))

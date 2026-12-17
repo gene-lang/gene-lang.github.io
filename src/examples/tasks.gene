@@ -1,0 +1,24 @@
+# spawn starts a task; await waits for its value
+(let task (spawn (+ 40 2)))
+($println "task result:" (await task))   # 42
+
+# A scope owns the tasks spawned inside it
+(fn compute_to [n]
+  (var total 0)
+  (for i in ($range 1 n ^^include_end)
+    (set total (+ total i)))
+  total)
+
+(let total
+  (scope
+    (let a (spawn (compute_to 10)))
+    (let b (spawn (compute_to 100)))
+    [(await a) (await b)]))
+($println "sums:" total)                 # [55 5050]
+
+# A failure in a task is raised where it is awaited
+(type Boom : Error)
+($println
+  (scope
+    (try (await (spawn (fail (Boom ^_msg "worker failed"))))
+      catch Boom $err/.message)))

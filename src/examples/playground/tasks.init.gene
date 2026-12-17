@@ -1,0 +1,5 @@
+(fn sum_to [n]
+  (var total 0)
+  (for i in ($range 1 n ^^include_end)
+    (set total (+ total i)))
+  total)
