@@ -168,32 +168,6 @@ catch _
   (println i ":" item))`,
 	},
 	{
-		title: 'AOP Decorators',
-		description:
-			'Aspect-oriented programming with before/around/after advices and reusable aspect bundles.',
-		code: `# Define a plain function
-(fn compute [a b]
-  (a + b))
-
-# before advice runs before the function body
-(before compute [a b]
-  (println "→ computing" a "+" b))
-
-# after advice receives the return value
-(after compute [a b result]
-  (println "← result:" result))
-
-# Calling compute now fires all advices
-(compute 3 4)
-# → computing 3 + 4
-# ← result: 7
-
-(println (compute 10 20))
-# → computing 10 + 20
-# ← result: 30
-# 30`,
-	},
-	{
 		title: 'Enums & Error Handling',
 		description:
 			'Algebraic data types with enums, typed catch blocks, and the $ex special variable.',
